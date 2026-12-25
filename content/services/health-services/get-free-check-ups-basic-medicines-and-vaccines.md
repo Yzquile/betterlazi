@@ -1,41 +1,39 @@
-# Lapu-Lapu City Government: Free Health Services
+# Rural Health Unit inquiries
 
-The Lapu-Lapu City Government offers free **check-ups, medicines, and vaccines** through the City Health Office (CHO), barangay health centers, and partner programs.
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
----
+## Verification status
 
-## 1. Free Medical Check-ups
+The dated source information below supports the existing office or program details. The local document checklist, transaction sequence, fees and processing times still need a current official service guide.
 
-| Service              | Where                        | Schedule                                     | Requirements                                              |
-| -------------------- | ---------------------------- | -------------------------------------------- | --------------------------------------------------------- |
-| General consultation | City/Barangay Health Centers | Mon–Fri, 8 AM–5 PM (varies by health center) | Individual Treatment Record (ITR) — issued on first visit |
+## Who can apply
 
----
+Patient eligibility, catchment coverage and referral requirements are awaiting a current facility notice.
 
-## 2. Free Basic Medicines
+## What to prepare
 
-| Service                                          | Where                                    | Schedule           | Requirements                                                                                     |
-| ------------------------------------------------ | ---------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------ |
-| Free basic medicines                             | City Health Office (CHO) pharmacy        | Mon–Fri, 8 AM–5 PM | Doctor’s prescription and/or referral from hospital/clinic                                       |
-| Medicines for indigent seniors (MAIFIPP program) | Partner pharmacies (Basak, Carajay, Ibo) | Pharmacy hours     | Must be an indigent senior citizen, bona fide resident; coverage caps (e.g., ₱3,000 out-patient) |
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
----
+## Where to start
 
-## 3. Free Vaccines & Immunization
+Contact the listed facility before travelling to confirm the service and appointment arrangements. [Find health facilities](/directory?q=health).
 
-| Beneficiary       | Vaccine/Service                                          | Where                        | Schedule                        | Requirements                                             |
-| ----------------- | -------------------------------------------------------- | ---------------------------- | ------------------------------- | -------------------------------------------------------- |
-| Children          | BCG, Pentavalent, OPV/IPV, MMR, Hepatitis B, PCV13 (EPI) | Barangay Health Centers      | Typically Wednesdays, 8 AM–4 PM | ECCD card (first-timers can get one onsite)              |
-| Pregnant women    | Tetanus Toxoid vaccine + supplements                     | Barangay Health Centers      | During prenatal services        | Proof of pregnancy, ECCD/record                          |
-| Animal bite cases | Anti-rabies vaccine (first dose free)                    | Animal Bite Treatment Center | Clinic hours                    | Proof of Lapu-Lapu residency (e.g., voter’s certificate) |
+## Steps to follow
 
----
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-## How to Avail
+## Fees and processing time
 
-1. **Check-ups** → Go to your Barangay Health Center or City Health Office; first-timers will be issued an ITR.
-2. **Medicines** → Bring a doctor’s prescription/referral; submit at CHO pharmacy window.
-3. **Child immunization** → Visit your barangay health center on immunization day with ECCD card.
-4. **Pregnancy services** → Attend prenatal visits at the barangay health center for free vaccine and supplements.
-5. **Anti-rabies** → Report to the Animal Bite Treatment Center; bring proof of residency.
-6. **Senior citizen medicines** → Visit participating partner pharmacies; follow MAIFIPP guidelines.
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
+
+## What you receive
+
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
+
+## Questions and follow-up
+
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
+
+## Source information
+
+For questions about check-ups, medicines and vaccine availability, the Department of Health lists Lazi Rural Health Unit and Lying-In Clinic in Tigbawan. PhilHealth publishes **{RHU_PHONE}** for the clinic. Ask which services are available, whether there is a fee and when to visit. [DOH facility list](https://ecs.doh.gov.ph/images/EPA_FOR_CY_2026/BIDDOCS-COURIER-EPA2025.pdf#page=81). [PhilHealth clinic listing](https://www.philhealth.gov.ph/partners/providers/facilities/accredited/FP_022826.pdf#page=34).

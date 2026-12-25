@@ -1,74 +1,39 @@
-# Check Garbage Collection Schedules and Request Pickup — Lapu-Lapu City
+# Whom to ask about waste collection
 
-The City Government of Lapu-Lapu manages **regular garbage collection** through the **City Environment and Natural Resources Office (CENRO)** and barangays. Residents and business owners are encouraged to follow the schedule and proper segregation rules.
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
----
+## Verification status
 
-## 1) Regular Garbage Collection
+The dated source information below supports the existing office or program details. The local document checklist, transaction sequence, fees and processing times still need a current official service guide.
 
-**How it works**
+## Who can apply
 
-- Collection schedules vary **by barangay** (usually **every other day** or **3 times per week**).
-- Trucks assigned to barangays cover **household waste**, **biodegradable**, and **residual/non-recyclable** garbage.
-- Segregation at source is **mandatory** — separate biodegradable, recyclable, residual, and special/hazardous waste.
+Collection coverage and accepted items depend on the barangay and waste type. Local route and drop-off coverage are awaiting confirmation.
 
-**Where to check schedules**
+## What to prepare
 
-1. **Barangay Hall** — each barangay posts its official collection schedule.
-2. **Barangay Facebook Pages** — most update residents when trucks are delayed or rescheduled.
-3. **City Information Office (CIO)** or **CENRO** announcements for citywide advisories (e.g., during holidays or typhoon disruptions).
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
-> Tip: Post the collection calendar on your fridge or gate to remind the household which days to take bins out.
+## Where to start
 
----
+Ask the barangay office serving the collection address about the current schedule. A dedicated municipal pickup or complaint contact is awaiting verification.
 
-## 2) Special Garbage Pickup (Bulk or Non-Routine Waste)
+## Steps to follow
 
-For **bulk waste** (e.g., furniture, appliances, construction debris, yard trimmings), collection is not part of the regular schedule.
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-**How to request**
+## Fees and processing time
 
-1. Visit your **Barangay Hall** or contact the **Barangay Environment Committee**.
-2. Provide details: type of waste, estimated volume, and address.
-3. Barangay coordinates with **CENRO** for scheduling a **special truck pickup**.
-4. Some barangays may require a **minimal fee** for bulk or special disposal.
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
 
-**Items usually needing special pickup**
+## What you receive
 
-- Large furniture, mattresses, appliances, e-waste
-- Construction/demolition debris
-- Hazardous household waste (paints, chemicals, batteries)
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
 
----
+## Questions and follow-up
 
-## 3) Contact Information
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
 
-- **City Environment and Natural Resources Office (CENRO)**  
-  Lapu-Lapu City Hall, Government Complex, Brgy. Pajo  
-  Phone: (032) 340-0004 (City Hall trunkline, ask for CENRO)  
-  Updates: via **City Information Office** FB page
+## Source information
 
-- **Barangay Halls** — each barangay has an Environment/ Solid Waste desk for local schedules and pickup requests.
-
----
-
-## 4) Quick Tips for Residents
-
-- Put garbage out **only on collection day**, early morning or night before.
-- Use durable, closed containers to prevent animal scattering.
-- For recyclables, check if your barangay has a **Materials Recovery Facility (MRF)** or partner junkshop.
-- During **rainy season/typhoons**, expect **schedule adjustments** — follow CIO or barangay announcements.
-- Avoid burning waste (strictly prohibited under RA 9003 / Clean Air Act).
-
----
-
-## 5) Businesses & Establishments
-
-- Businesses must comply with **segregation** and may need to contract **accredited private haulers** for bulk/industrial waste.
-- Keep proof of disposal (receipts/hauling contracts) for compliance inspections by CENRO.
-
----
-
-### Key Reminder
-
-Following your barangay’s **garbage collection schedule** and properly requesting **special pickups** keeps the city clean and prevents flooding, pests, and health risks.
+Section 10 of RA 9003 assigns barangays responsibility for collecting biodegradable, compostable and reusable waste. The municipality handles collection of non-recyclable and special waste. Ask your barangay for the route and day serving your address. BetterLazi has yet to verify a municipal route timetable. [RA 9003, section 10](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4800).

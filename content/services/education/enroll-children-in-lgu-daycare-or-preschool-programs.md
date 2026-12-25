@@ -1,78 +1,39 @@
-# Enroll Children in LGU Daycare or Preschool Programs — Lapu-Lapu City
+# Daycare enrollment inquiries
 
-The Lapu-Lapu City Government, through the **City Social Welfare and Development Office (CSWDO)** and barangays, operates **daycare centers** and supports **public preschool education**.
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
----
+## Verification status
 
-## 1) LGU Daycare Programs
+The dated source information below supports the existing office or program details. The local document checklist, transaction sequence, fees and processing times still need a current official service guide.
 
-**What’s offered**
+## Who can apply
 
-- Early childhood care and development for children aged **3–4 years old**.
-- Daily activities on socialization, basic learning skills, play-based lessons, and health/nutrition monitoring.
-- Free or minimal-cost supplementary feeding (depending on barangay program).
+Age, residency, school enrollment and income rules depend on the program. Current eligibility and representative rules are awaiting the relevant enrollment or application notice.
 
-**Who can join**
+## What to prepare
 
-- Children aged **3–4 years old** who are residents of the barangay.
-- Priority is often given to **indigent families** or those referred by barangay officials.
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
-**Requirements (typical)**
+## Where to start
 
-- Child’s **birth certificate** (PSA copy or local civil registrar copy).
-- **Barangay clearance** or proof of residency.
-- 1×1 ID photo of the child (for records).
-- Filled-out **Daycare Enrollment Form** (available at the center).
+For technical training and scholarship inquiries, contact [Lazi Technical Institute](/directory?q=training). The responsible office for municipal assistance or daycare enrollment is awaiting confirmation.
 
-**How to enroll**
+## Steps to follow
 
-1. Visit your **Barangay Daycare Center** or **Barangay Hall** to ask for the enrollment schedule.
-2. Submit required documents and fill out the enrollment form.
-3. Attend the orientation session for parents/guardians (usually held before classes start).
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-**Cost:** Free (LGU-funded), though some barangays may request voluntary contributions for class materials.
+## Fees and processing time
 
----
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
 
-## 2) Public Preschool (Kindergarten)
+## What you receive
 
-**What’s offered**
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
 
-- Department of Education (DepEd) **Kindergarten Program** for **5-year-old children**, implemented in public elementary schools.
-- Focus on school readiness: literacy, numeracy, and social skills.
+## Questions and follow-up
 
-**Who can join**
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
 
-- Children aged **5 years old** by the opening of the school year.
-- Priority for residents within the school’s catchment area.
+## Source information
 
-**Requirements (typical DepEd)**
-
-- Child’s **birth certificate** (PSA).
-- Proof of residency (Barangay Certificate).
-- 2×2 ID photo of the child.
-- Accomplished **DepEd Kindergarten Registration Form** (given at school).
-
-**How to enroll**
-
-1. Proceed to the **nearest public elementary school** during the announced **DepEd early registration** or regular enrollment period.
-2. Submit required documents to the school registrar.
-3. Attend orientation for parents and guardians.
-
-**Cost:** Free (government-funded).
-
----
-
-## Contact & Updates
-
-- **Barangay Daycare Centers** — Enrollment schedules and requirements are usually announced by barangay officials.
-- **City Social Welfare and Development Office (CSWDO)** — Oversees daycare programs.
-- **DepEd Lapu-Lapu City Division** — Manages public kindergarten enrollment.
-
----
-
-### Quick Tips
-
-- Enroll early — daycare and preschool slots may be limited per barangay/school.
-- Keep copies of your child’s **birth certificate** and **barangay certificate** ready.
-- Attend parent orientations to understand your role in supporting your child’s early education.
+DSWD documented Lazi daycare workers’ participation in its July 2024 municipal activity. The public report establishes local daycare activity. A current center list, enrollment dates, age rules and fees are still needed for a family to plan enrollment. [DSWD Field Office VII report](https://fo7.dswd.gov.ph/dswd-7-shares-information-with-lazi-community-workers/).

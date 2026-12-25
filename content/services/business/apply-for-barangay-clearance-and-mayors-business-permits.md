@@ -1,65 +1,39 @@
-# How to Set Up a Business Partnership
+# Starting a business
 
-## Step 1: Register with SEC
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
-**Prepare documents:**
+## Who can apply
 
-- Partnership name (check via [SEC eSPARC](https://espac.sec.gov.ph/))
-- Notarized Articles of Partnership
-- IDs/TINs of partners, office address, capital structure
+Business permit requirements depend on whether the application is new or a renewal and on the business activity. Lazi-specific eligibility and representative rules are awaiting the current Citizen?s Charter.
 
-**File online** through [SEC eSPARC](https://espac.sec.gov.ph/) and pay fees.
+## What to prepare
 
-**Output:** SEC Certificate of Recording + Approved Business Name
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
-## Step 2: Apply for Business Permit
+## Where to start
 
-Go to **Lapu-Lapu City BPLO** (Business Permit and Licensing Office).
+Ask the municipal office which Business One Stop Shop or responsible office handles this transaction. A verified municipal contact is available in the [office directory](/directory?q=municipal).
 
-**Requirements:**
+## Steps to follow
 
-- Unified Application Form
-- SEC Certificate of Registration + Articles of Partnership
-- Occupancy Permit (if owner) OR Lease Contract (if renting)
-- Community Tax Certificate (CTC)
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-Apply in person or online via [Lapu-Lapu Online Business Permit Portal](https://businesspermit.lapulapucity.gov.ph/).
+## Fees and processing time
 
-> Note: Inspections may include zoning, sanitary, and fire safety checks.
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
 
-## Step 3: Register with BIR
+## What you receive
 
-File at the **BIR Revenue District Office (RDO)** where your office is located.
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
 
-- Fill out [BIR Form 1903](https://www.bir.gov.ph/images/1903%20Jan%202024.pdf)
-- Submit SEC Certificate + Articles of Partnership + valid IDs
-- Pay registration fee + Documentary Stamp Tax (DST)
+## Questions and follow-up
 
-**Within 30 days of receiving BIR Certificate:**
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
 
-- Apply for Authority to Print Receipts (Form 1906) OR enroll in e-invoicing
-- Register your Books of Accounts
+## Source information
 
-## Step 4: Register as Employer (if hiring)
+Under the national implementing rules for RA 11032, the local Business One Stop Shop receives applications, coordinates payment and issues business permits. Ask for Lazi’s current Citizen’s Charter entry for your activity to identify the applicable barangay clearance, documents, fees and filing channel. [RA 11032 implementing rules, Rule IX](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/96391).
 
-Enroll with:
+## National registrations
 
-- [SSS](https://www.sss.gov.ph/)
-- [PhilHealth](https://www.philhealth.gov.ph/)
-- [Pag-IBIG](https://www.pagibigfund.gov.ph/)
-
-## Process Flow
-
-1. SEC name check + register via [SEC eSPARC](https://espac.sec.gov.ph/)
-2. Secure Barangay Certification + site/lease documents
-3. Apply for Business Permit at [Lapu-Lapu BPLO](https://businesspermit.lapulapucity.gov.ph/)
-4. File BIR Form 1903 → apply ATP → register books
-
-## Document Checklist
-
-- [ ] SEC Articles of Partnership + SEC Certificate
-- [ ] Lease Contract OR Occupancy/Building docs
-- [ ] Lapu-Lapu BPLO Unified Application Form + CTC
-- [ ] BIR Form 1903, IDs, ATP/Books
-
-With these steps, your partnership in Lapu-Lapu City will be fully compliant and ready to operate!
+For the relevant national transactions, use the [DTI business name guide](/services/business/business-name-registration) and [BIR registration guide](/services/business/tax-registration). Confirm Lazi-specific permit documents and clearance order with the municipal office.

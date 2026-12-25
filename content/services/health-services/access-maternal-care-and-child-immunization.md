@@ -1,49 +1,39 @@
-# Access Maternal Care & Child Immunization — Lapu-Lapu City
+# Lazi Lying-In Clinic
 
-The City Health Office (CHO) and barangay health centers provide **prenatal care**, **family planning**, and **free routine child immunization** for residents.
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
----
+## Verification status
 
-## Maternal Care (Prenatal & Related Services)
+The dated source information below supports the existing office or program details. The local document checklist, transaction sequence, fees and processing times still need a current official service guide.
 
-| Service                                                             | Where                       | Schedule                                                               | Requirements                                    | Cost                                                       |
-| ------------------------------------------------------------------- | --------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------- |
-| Prenatal check-ups (by midwife/nurse; physician referral as needed) | **Barangay Health Centers** | Mon–Fri (typical clinic hours; varies by center)                       | Prenatal record (issued/updated at first visit) | **Free**                                                   |
-| Family Planning counseling & methods                                | **Barangay Health Centers** | Mon–Fri **8:00 AM–4:00 PM**; Sat **8:00 AM–1:00 PM** (except holidays) | Personal appearance for counseling              | **Free** counseling (methods per DOH program availability) |
+## Who can apply
 
-**Tip:** Bring any previous prenatal card/records and a valid ID. If you’re new, staff will register you and issue the needed record at the health center.
+Patient eligibility, catchment coverage and referral requirements are awaiting a current facility notice.
 
----
+## What to prepare
 
-## Child Immunization (EPI)
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
-Routine childhood vaccines are provided **free** under the Expanded Program on Immunization (EPI).
+## Where to start
 
-| Age/Visit                          | Vaccines (examples)                                                        | Where                       | Regular Day/Time                                  | Requirements                          | Cost     |
-| ---------------------------------- | -------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------- | ------------------------------------- | -------- |
-| Birth–12 months (per DOH schedule) | **BCG**, **Pentavalent**, **OPV/IPV**, **MMR**, **Hepatitis B**, **PCV13** | **Barangay Health Centers** | **Wednesdays, 8:00 AM–4:00 PM** (except holidays) | **ECCD card** (issued on first visit) | **Free** |
+Contact the listed facility before travelling to confirm the service and appointment arrangements. [Find health facilities](/directory?q=health).
 
-> First time? The health worker will **issue an ECCD card** and guide you on next-dose return dates.
+## Steps to follow
 
----
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-## How to Avail (Quick Steps)
+## Fees and processing time
 
-1. **Go to your Barangay Health Center** during clinic hours (or the posted EPI day for vaccines).
-2. **Register/Update your record:** Prenatal record for mothers, **ECCD card** for children (issued if first time).
-3. **Receive service:** Prenatal assessment, counseling (and TT vaccine/supplements per program), or child vaccination per EPI schedule.
-4. **Book your return date** for follow-ups and next vaccine doses as advised by the health staff.
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
 
----
+## What you receive
 
-## Notes & Extras
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
 
-- **Medical consultations** at health centers are **free** (Mon–Fri, 8:00 AM–5:00 PM; center schedules apply). Useful if you need a doctor’s assessment alongside prenatal care.
-- The CHO and health centers also run **mother’s classes** and promote **facility-based delivery**; ask your midwife for schedules.
+## Questions and follow-up
 
----
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
 
-**References**
+## Source information
 
-- [Lapu-Lapu City Government – Services](https://lapulapucity.gov.ph)
-- [Department of Health – Expanded Program on Immunization](https://doh.gov.ph)
+PhilHealth lists the clinic in Tigbawan as a family planning provider in its February 2026 directory. Its public contact details are **{RHU_PHONE}** and **{RHU_EMAIL}**. Call for antenatal appointments, child immunization days and requirements. The listing covers family planning accreditation through 31 December 2026. [PhilHealth family planning provider directory, 28 February 2026](https://www.philhealth.gov.ph/partners/providers/facilities/accredited/FP_022826.pdf#page=34).

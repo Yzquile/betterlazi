@@ -1,132 +1,63 @@
-# Renew Permits and Pay Local Business Taxes — Lapu-Lapu City
+# New and Renewal of Business Permits
 
-Use this guide to renew your **Mayor’s/Business Permit** and **Local Business Taxes (LBT)** with the City Government.
+This service provides guidance to individuals and business owners applying for a new Business/Mayor's Permit or renewing an existing one in the Municipality of Lazi, Siquijor.
 
----
+The application is handled by the Office of the Business Permit Licensing, with requirements and clearances obtained from the respective municipal and government offices.
 
-## Who Must Renew
+## Who can apply
 
-- All businesses operating in Lapu-Lapu City: **sole proprietors, partnerships, corporations, NGOs, cooperatives, online sellers with local presence**, and professionals with a business office.
-- Renewal applies to **main office and each branch**.
+- Individuals planning to establish and operate a new business in Lazi.
+- Existing business owners renewing their Business/Mayor's Permit.
+- Sole proprietors, corporations, cooperatives, and associations operating or planning to operate within the municipality.
 
----
+Additional requirements may depend on the type of business, its ownership structure, and the location of its premises.
 
-## When to Renew
+## What to prepare
 
-- **Annual renewal period:** **First 20 days of January** (as provided in the Local Government Code).
-- **Payments:** either **annually** or **quarterly** (1st qtr due during renewal; next quarters usually due on or before the **20th** day of April, July, and October).
-- Late filings incur **surcharges and interest**.
+Based on the requirements checklist provided by the Office of the Business Permit Licensing, applicants should prepare the following documents, as applicable.
 
-> Tip: Prepare your documents **by December** so you can file in the first week of January.
+### General requirements
 
----
+- Barangay Business Clearance – Barangay Hall
+- Barangay Health Clearance – Barangay Hall
+- National Police Clearance – Police Station
+- Fire Safety requirements – Bureau of Fire Protection (BFP)
+- Medical Certification and Health Clearance – Lazi Health Center
+- PhilHealth Clearance / Certification
+- PAG-IBIG Fund Clearance / Certification
+- SSS Clearance / Certification
 
-## What You’ll Need (Typical Requirements)
+### Business registration requirements
 
-**Business Information**
+Prepare the applicable registration document based on your business organization:
 
-- Prior year **Mayor’s/Business Permit** and **Official Receipts**.
-- **DTI/SEC/CDA** registration (whichever applies).
-- **BIR** Certificate of Registration (Form 2303) and **Authority to Print** (if any).
-- **Contract of Lease** / **Tax Declaration** / **Certificate of Occupancy** (as applicable).
-- **Valid IDs** of owner or authorized representative (+ **SPA** or Board Resolution if not the owner).
+- **Sole Proprietorship:** DTI Registration
+- **Corporation, Cooperative, or Association:** SEC Registration
 
-**Revenue/Tax Basis**
+### Additional requirements
 
-- **Sworn Declaration of Gross Sales/Receipts** for the **preceding year** (or **Audited FS**/**Accountant-certified** FS if applicable).
-- **Inventory list** (selected industries) and **machine/equipment list** (if applicable).
+- **For renewal:** Financial Statement
+- **For businesses operating in rented spaces:** Lease of Contract
 
-**Regulatory Clearances** (city/BPLO may route you during assessment)
+**Important reminders:**
 
-- **Barangay Clearance** (for business).
-- **Sanitary Permit** (Health).
-- **Fire Safety Inspection Certificate (FSIC)** (BFP).
-- **Environmental/Disposal Permits** (if required by the nature of business).
-- **Zoning/Occupancy** updates if there were renovations or transfers.
+- Confirm which requirements apply to your particular business.
+- Ask the Office of the Business Permit Licensing whether additional documents are necessary for new applications or renewals.
+- Cedula and Sanitary Permit were also mentioned during an initial inquiry with the municipal office. Confirm whether these are still required and whether they are separate from the documents listed above.
 
-> Note: Actual required clearances vary by business **nature, size, and risk category**. Bring your **previous permits** to guide the checker.
+## Where to apply
 
----
+Start by inquiring at the **Office of the Business Permit Licensing** at the Municipal Hall of Lazi.
 
-## Step-by-Step (Walk-In)
+The office can provide guidance on the application process, applicable documentary requirements, and the next steps for securing your Business/Mayor's Permit.
 
-1. **Pre-screening / Queuing**
-   - Go to the **Business One-Stop Shop (BOSS)** during the renewal period.
-   - Get your queue number; submit last year’s permit and basic IDs for pre-check.
+## Steps to follow
 
-2. **Application & Declaration**
-   - Fill out the **Business Renewal Form** and the **Sworn Declaration of Gross Sales/Receipts**.
-   - Declare any **changes** (business name, nature, capitalization, number of employees, floor area, machinery, location).
+Based on the initial information gathered from the municipal office, applicants should follow these general steps:
 
-3. **Regulatory Routing**
-   - The evaluator will route you (if needed) to: **Barangay**, **Sanitary/Health**, **Zoning**, **Environmental**, and **BFP** for assessment/inspection.
-
-4. **Assessment**
-   - **BPLO** computes **Local Business Tax**, **Regulatory Fees**, and **Other Charges** (signage, garbage, sanitary, etc.).
-   - Choose **Annual** or **Quarterly** payment.
-
-5. **Payment**
-   - Pay at the **City Treasurer’s** cashier or accredited payment options (if available).
-   - Receive **Official Receipt(s)**.
-
-6. **Releasing**
-   - Claim your **Mayor’s/Business Permit**, **FSIC/Sanitary**, **Stickers/Plates**, and **Occupational permits** (if issued with the pack).
-   - Post the permit and required notices **conspicuously** at your place of business.
-
----
-
-## (If Available) Online / Hybrid Filing
-
-- Some transactions may be done via the city’s **online business portal** or **pre-assessment** channels (if announced).
-- Prepare **scanned PDFs** of your documents (clear, legible; 1 file per requirement).
-- After online assessment, proceed to **payment** (e-payment or onsite) and **permit releasing** per instructions.
-
-> If unsure, confirm at the start of the renewal period if **online pre-filing** is open for your business type.
-
----
-
-## How Your Dues Are Computed
-
-- **Local Business Tax (LBT):** Based on **gross sales/receipts** of the prior year and your **business category** (rates and brackets per local tax ordinance).
-- **Regulatory/Service Fees:** e.g., **Sanitary**, **Zoning**, **Garbage**, **Signage**, **Occupational**, and **Fire** fees/clearances.
-- **Other Assessments:** May apply for **delivery vehicles**, **storage/stockrooms**, **machinery**, or **special permits**.
-
----
-
-## Penalties for Late Renewal
-
-- **Surcharge** (commonly up to **25%** of the tax due) **plus** **monthly interest** (commonly up to **2% per month**) until fully paid, subject to the city’s ordinance caps.
-- Possible **closure/tagging** and **inspection findings** if you continue operations without a valid permit.
-
----
-
-## Changes You Must Report
-
-- **Change of address**, **trade/brand name**, **ownership structure**, **business activity**, **floor area**, **machinery**, or **employee count**.
-- **Temporary closure** or **permanent cessation**:
-  - File a **Business Retirement** to stop tax accruals.
-  - Submit **inventory and last day of operation**, settle any **delinquencies**, and surrender old permits/plates.
-
----
-
-## Practical Tips
-
-- **Bring copies** of everything (and soft copies on a USB/phone).
-- If you had **renovations** or **new equipment**, bring **permits/invoices**—it speeds up Zoning/BFP review.
-- **Coordinate early** with your **lessor** for building-related documents (occupancy, fire compliance).
-- For **food/health businesses**, schedule **Sanitary inspections** early; ensure staff have updated **health cards** if required.
-- Keep a **renewal calendar**: Q2/Q3/Q4 due dates if you chose quarterly.
-
----
-
-## Quick Checklist (Print This)
-
-- [ ] Last year’s **Mayor’s/Business Permit** and **ORs**
-- [ ] **DTI/SEC/CDA** registration & **BIR 2303**
-- [ ] **Lease/Occupancy**/Tax Declaration (as applicable)
-- [ ] **Sworn Gross Sales/Receipts** (prev. year) / **FS**
-- [ ] **Barangay Clearance** (business)
-- [ ] **Sanitary** & **FSIC** (and other routed clearances)
-- [ ] **Valid ID** / **SPA or Board Resolution** for representative
-- [ ] Payment (cash/card) for **taxes & fees**
-- [ ] Collect **Permit**, **Stickers/Plates**, post on site
+1. Inquire at the Office of the Business Permit Licensing regarding the application and applicable requirements.
+2. Secure the necessary clearances and certifications from the respective offices and agencies.
+3. Complete and submit the required documents to the responsible municipal office.
+4. Follow the instructions for assessment and payment of applicable fees.
+5. Proceed to the Office of the Mayor for the Mayor's signature, as instructed by the municipal office.
+6. Follow the instructions

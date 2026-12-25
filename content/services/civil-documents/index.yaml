@@ -1,0 +1,51 @@
+# description: Civil registry records, government-issued IDs, clearances and passports, with official application channels.
+pages:
+  # Civil registry
+  - name: PSA birth certificate
+    slug: psa-birth-certificate
+  # - name: PSA marriage certificate
+  #   slug: psa-marriage-certificate
+  # - name: PSA death certificate
+  #   slug: psa-death-certificate
+  - name: Advisory on Marriages (formerly CENOMAR)
+    slug: advisory-on-marriages
+  - name: Certified copy from the Local Civil Registrar
+    slug: lcro-certified-copy
+  - name: Registering a birth
+    slug: birth-registration
+  - name: Late registration of birth
+    slug: late-birth-registration
+  - name: Marriage license
+    slug: marriage-license
+  - name: Registering a death and burial permit
+    slug: death-registration
+  - name: Correcting civil registry records
+    slug: correct-civil-record
+
+  # Identity
+  - name: PhilSys National ID
+    slug: national-id
+  - name: First-time adult passport application
+    slug: adult-passport
+  - name: Adult passport renewal
+    slug: adult-renewal-epassport
+  - name: First-time minor passport application
+    slug: minor-new
+  - name: Minor passport renewal
+    slug: minor-renewal-epassport
+
+  # Clearances and certificates
+  # - name: Barangay clearance and certificates
+  #   slug: barangay-clearance
+  # - name: Community tax certificate (cedula)
+  #   slug: cedula
+  # - name: NBI clearance
+  #   slug: nbi-clearance
+  # - name: Police clearance
+  #   slug: police-clearance
+
+  # Other
+  # - name: Apostille
+  #   slug: apostille
+  # - name: Voter registration and certification
+  #   slug: voter-certification

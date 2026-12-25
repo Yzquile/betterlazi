@@ -1,81 +1,43 @@
-# Join Health Programs — Lapu-Lapu City (Nutrition, Dengue Control, TB Treatment)
+# TB laboratory locations and nutrition programs
 
-Below are city-led and national programs you can join through your **Barangay Health Center** and the **City Health Office (CHO)**.
+Preparation and application guidance for this service in Lazi. Local requirements are being verified against the responsible office?s published instructions.
 
----
+## Verification status
 
-## 1) Nutrition Programs
+The dated source information below supports the existing office or program details. The local document checklist, transaction sequence, fees and processing times still need a current official service guide.
 
-**What’s offered**
+## Who can apply
 
-- Supplementary feeding for day-care children.
-- Community nutrition activities such as breastfeeding promotion, growth monitoring, and health education.
-- Special events during Nutrition Month (July) and city-wide wellness programs.
+Patient eligibility, catchment coverage and referral requirements are awaiting a current facility notice.
 
-**Who can join**
+## What to prepare
 
-- Day-care children and families identified by barangays or CSWD.
-- Residents may also take part in open city nutrition events.
+Awaiting the current Lazi document checklist. Before collecting documents or paying for copies, ask the responsible office for its latest requirements, including originals, number of copies, accepted alternatives and rules for representatives.
 
-**How to join**
+## Where to start
 
-1. Visit your **Barangay Health Center** or ask the **Barangay Nutrition Scholar (BNS)** about ongoing feeding programs.
-2. Join community activities and city-wide nutrition events announced by the **City Health Office (CHO)** or City Information Office.
+Contact the listed facility before travelling to confirm the service and appointment arrangements. [Find health facilities](/directory?q=health).
 
-**Cost:** Free for eligible beneficiaries.
+## Steps to follow
 
----
+The official local sequence is awaiting verification. Ask the responsible office where documents are checked, where any assessment and payment take place, and how the result is released.
 
-## 2) Dengue Control Programs
+## Fees and processing time
 
-**What’s offered**
+Awaiting a dated local fee schedule and published processing time. Confirm any exemptions, payment channel, application deadline and transaction cutoff with the office.
 
-- Community clean-up drives under the **ABKD (Aksyon Barangay Kontra Dengue)** program.
-- Daily “4 o’clock habit” — searching and destroying mosquito breeding sites.
-- Misting, fogging, and entomological surveys led by the CHO.
-- Information campaigns during Dengue Awareness Month and rainy season.
+## What you receive
 
-**How to join**
+The exact document, benefit or service provided, collection arrangements and any validity period are awaiting the current service instructions.
 
-1. Take part in barangay clean-up drives and follow the **4S strategy** (Search & Destroy, Self-protection, Seek early consultation, Support fogging/misting).
-2. Cooperate when CHO teams conduct **misting** or **house-to-house larval checks**.
+## Questions and follow-up
 
-**Cost:** Free; no registration needed.
+Use the office contact or agency inquiry channel published below. Ask how to follow up on an application and keep any reference number or receipt issued to you.
 
----
+## Source information
 
-## 3) TB Treatment (NTP TB-DOTS)
+The DOH National TB Control Program lists laboratory sites at the rural health unit on National Highway in Tigbawan and at the community hospital in Nagerong. Ask the facility about referrals and testing hours. [DOH TB facility directory](https://ntp.doh.gov.ph/resources/facilities/?FacilitySearch%5Bprivate%5D=0&FacilitySearch%5Bregion_id%5D=070000000&FacilitySearch%5Btype_id%5D=5&yiiwp-page=6).
 
-**What’s offered**
+The National Nutrition Council identifies Lazi as a pilot municipality for supplementary feeding for nutritionally at-risk pregnant women. Current enrollment and the local dengue program schedule still need a dated notice. [National Nutrition Council program report](https://nnc.gov.ph/visayas-region/siquijor-province-adopts-tutok-kainan-supplementary-program/).
 
-- Free consultations, diagnostic tests, and full course of anti-TB medicines under the **National Tuberculosis Program (NTP)**.
-- Supervised treatment through the **Directly Observed Therapy Short-course (DOTS)** approach.
-
-**Where**
-
-- Lapu-Lapu City Health Office (DOTS facility) and affiliated barangay health centers.
-
-**How to join**
-
-1. Go to your **Barangay Health Center** or the **CHO DOTS Clinic** for TB screening.
-2. If diagnosed, you will be enrolled in DOTS — treatment and medicines are given for free.
-3. Regular follow-up visits will be scheduled to monitor your recovery.
-
-**Cost:** Free for all TB patients.
-
----
-
-## Contact & Updates
-
-- **Barangay Health Centers** — First point of contact for nutrition, dengue, and TB programs.
-- **Lapu-Lapu City Health Office (CHO)** — Main office for program schedules and services.
-- **City Information Office** — Posts updates on city-wide campaigns and health events.
-
----
-
-### Quick Tips
-
-- Bring a **valid ID** and your **barangay health record** (if you already have one).
-- For TB symptoms (cough for 2 weeks or more, weight loss, night sweats), seek screening immediately.
-- Join community clean-up drives and practice the 4 o’clock habit to prevent dengue.
-- Attend barangay nutrition events and feeding programs for your children’s growth and wellness.
+PhilHealth also listed Lazi Rural Health Unit as a TB DOTS package provider in its February 2026 directory. [PhilHealth TB DOTS directory, page 53](https://www.philhealth.gov.ph/partners/providers/facilities/accredited/DOTS_022826.pdf#page=53).

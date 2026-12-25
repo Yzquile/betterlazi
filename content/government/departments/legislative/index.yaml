@@ -1,9 +1,12 @@
-# legislative Department Pages
-# This file contains all the pages/governments/departments/legislative available under the Department
-#
 layout: grid
-title: 'Legislative Department'
-description: 'Page Description'
+title: Sangguniang Bayan
+description: Michael Ondo Omictin is the vice mayor listed in the February 2026 DILG directory. The elected roster and its source are available on the Departments page.
 pages:
-  - name: 'Councilor A'
-    description: 'Description'
+  - name: Juvy Tuastomban Balacy
+  - name: Remefrancis Lumacad Sierras
+  - name: Jerry Daniel Tumapon
+  - name: Primo Bayhonan Sumalpong
+  - name: Myrna Bandigas Ondo
+  - name: Prisco Corsame Tan Pastor
+  - name: Irene Jaictin Tuastomban
+  - name: Dale Ligutom Dimagnaong
