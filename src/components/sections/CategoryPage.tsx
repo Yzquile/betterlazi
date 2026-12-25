@@ -7,6 +7,7 @@ import { Text } from '../ui/Text';
 import Notice from '../ui/Notice';
 import PageList from './PageList';
 import type { Category, CategoryIndex } from '../../data/yamlLoader';
+import { translateContent } from '../../lib/contentTranslation';
 
 interface CategoryPageProps {
   category: Category | undefined;
@@ -44,9 +45,9 @@ export default function CategoryPage({
           <Breadcrumbs className="mb-8" />
           {Icon && <Icon className="mb-4 h-8 w-8 text-ed-navy" />}
           <div className="max-w-[850px]">
-            <Heading>{category.category}</Heading>
+            <Heading>{translateContent(category.category)}</Heading>
             <Text size="lg" className="mb-0">
-              {category.description}
+              {translateContent(category.description)}
             </Text>
           </div>
         </Container>
@@ -59,8 +60,12 @@ export default function CategoryPage({
           <>
             {(index.title || index.description) && (
               <div className="mb-8">
-                {index.title && <Heading level={2}>{index.title}</Heading>}
-                {index.description && <Text>{index.description}</Text>}
+                {index.title && (
+                  <Heading level={2}>{translateContent(index.title)}</Heading>
+                )}
+                {index.description && (
+                  <Text>{translateContent(index.description)}</Text>
+                )}
               </div>
             )}
             <PageList

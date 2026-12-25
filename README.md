@@ -4,12 +4,14 @@ BetterLazi is an independent, unofficial, community-maintained civic technology 
 
 ## Start here
 
-Use pnpm 12.9.1 with a compatible Node.js runtime:
+Use a compatible Node.js runtime and your preferred package manager. The maintainer uses pnpm, but the standard npm scripts work with npm as well:
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm dev
 ```
+
+With npm, use `npm install` followed by `npm run dev`. Do not commit a generated `package-lock.json`; this repository keeps `pnpm-lock.yaml` as its canonical lockfile.
 
 Useful checks before opening a pull request:
 
@@ -65,7 +67,7 @@ In short: edit `src/` for application behavior and `content/` for published civi
 2. Keep one leading `#` title and a short introductory paragraph.
 3. Use clear headings, short paragraphs, lists, and tables where they help residents scan the page.
 4. Verify every office name, phone number, fee, requirement, schedule, and URL. If something is not verified, say so in the page instead of guessing.
-5. Run `pnpm build` and review the page locally.
+5. Run `pnpm build` (or `npm run build`) and review the page locally.
 
 ### Add a page to an existing category
 
@@ -99,6 +101,8 @@ English Markdown is the fallback. A localized page may sit beside it using the s
 
 For longer writing and non-technical editing instructions, see [CONTENT-GUIDE.md](CONTENT-GUIDE.md) and [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md). See [docs/service-guide-template.md](docs/service-guide-template.md) for a page template.
 
+The translation workflow is defined by `scripts/translation-priority.json`. Run `pnpm i18n:check` (or `npm run i18n:check`) before submitting translation changes. Priority pages must have Filipino and Cebuano Markdown files; other pages may use the English fallback until they are translated.
+
 ## Repository hygiene
 
 Commit source, content, documentation, and the single canonical `pnpm-lock.yaml`. Do not commit:
@@ -108,7 +112,7 @@ Commit source, content, documentation, and the single canonical `pnpm-lock.yaml`
 - local Terraform state or `terraform.tfvars`;
 - editor settings, logs, or other files already covered by `.gitignore`.
 
-This repository uses pnpm, so `package-lock.json` is intentionally not kept alongside `pnpm-lock.yaml`.
+The canonical lockfile is `pnpm-lock.yaml`, but npm can be used locally. Do not commit a generated `package-lock.json` alongside it.
 
 ## Deployment and project notes
 

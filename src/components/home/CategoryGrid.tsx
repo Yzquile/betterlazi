@@ -1,5 +1,6 @@
 import * as LucideIcons from 'lucide-react';
 import LinkCard from '../ui/LinkCard';
+import { translateContent } from '../../lib/contentTranslation';
 
 export interface CategoryGridItem {
   category: string;
@@ -29,8 +30,8 @@ export default function CategoryGrid({
           key={category.slug}
           to={`${basePath}/${category.slug}`}
           icon={getIcon(category.icon)}
-          title={category.category}
-          description={category.description}
+          title={translateContent(category.category)}
+          description={translateContent(category.description)}
         />
       ))}
     </div>

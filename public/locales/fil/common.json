@@ -1,0 +1,65 @@
+{
+  "tasks": {
+    "heading": "Paano ko…?",
+    "clinic": "Maghanap ng klinika",
+    "hall": "Makipag-ugnayan sa munisipyo",
+    "training": "Magtanong tungkol sa pagsasanay",
+    "permit": "Mag-renew ng permit sa negosyo",
+    "emergency": "Humingi ng tulong sa emerhensiya",
+    "all": "Tingnan ang lahat ng tanggapan at pasilidad"
+  },
+  "about": "Tungkol",
+  "language": "Wika",
+  "site_name": "BetterLazi",
+  "site_description": "Malayang teknolohiyang sibiko para sa Lazi",
+  "hero": {
+    "title": "BetterLazi",
+    "subtitle": "Impormasyon para sa komunidad ng Lazi, Siquijor, Pilipinas.",
+    "nationalId": "Pambansang ID",
+    "birthCertificate": "Birth Certificate",
+    "businessRegistration": "Pagpaparehistro ng Negosyo"
+  },
+  "services": {
+    "title": "Mga serbisyo at impormasyon",
+    "governmentServices": "Mga serbisyo ng pamahalaan",
+    "description": "Hanapin ang mga tanggapan, gabay sa serbisyo, at sanggunian para sa Lazi.",
+    "viewAll": "Tingnan ang lahat ng serbisyo",
+    "viewAllCategory": "Tingnan lahat"
+  },
+  "governmentActivity": {
+    "title": "Mga gawain ng pamahalaan",
+    "description": "Alamin ang tungkol sa pamahalaang bayan ng Lazi."
+  },
+  "navbar": {
+    "directory": "Direktoryo",
+    "services": "Mga serbisyo",
+    "government": "Pamahalaan",
+    "hotlines": "Mga hotline",
+    "holidays": "Mga pista opisyal"
+  },
+  "weather": {
+    "title": "Mga update sa panahon"
+  },
+  "forex": {
+    "title": "Mga palitan ng salapi"
+  },
+  "news": {
+    "title": "Mga pinakabagong balita at update"
+  },
+  "footer": {
+    "copyright": "Binuo gamit ang Better Local Gov at mga ambag ng komunidad nito."
+  },
+  "joinUs": {
+    "stripTitle": "Sumali sa #CivicTech Revolution",
+    "stripSubtitle": "Tumulong na bumuo ng mas mahusay na serbisyo at pamamahala sa Pilipinas gamit ang teknolohiya",
+    "joinNow": "Sumali ngayon",
+    "discord": "Discord",
+    "bannerTitle": "Sumali sa #CivicTech Revolution",
+    "bannerSubtitle": "Tumulong na bumuo ng kinabukasan ng Pilipinas at pamamahala gamit ang teknolohiya.",
+    "bannerHighlight": "Pinangungunahan ng mga boluntaryo. Open source. Pinapatakbo ng komunidad.",
+    "joinMovement": "Sumali sa aming kilusan",
+    "or": "o",
+    "joinDiscord": "Sumali sa Discord",
+    "features": "Imprastraktura • Mentorship • Komunidad • Lugar ng opisina"
+  }
+}

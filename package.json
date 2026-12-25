@@ -16,7 +16,10 @@
     "convert-yaml": "node scripts/yaml-to-json.js",
     "dev:yaml": "pnpm convert-yaml && pnpm dev",
     "setup": "node scripts/setup-starter-kit.js",
-    "index-content": "node scripts/index-content.mjs"
+    "index-content": "node scripts/index-content.mjs",
+    "i18n:extract": "node scripts/extract-content-translations.mjs",
+    "i18n:check": "node scripts/check-translations.mjs",
+    "content:i18n:check": "node scripts/check-markdown-translations.mjs"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [

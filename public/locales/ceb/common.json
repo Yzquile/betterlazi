@@ -1,0 +1,65 @@
+{
+  "tasks": {
+    "heading": "Unsaon nako…?",
+    "clinic": "Pangita og klinika",
+    "hall": "Kontaka ang munisipyo",
+    "training": "Pangutana bahin sa pagbansay",
+    "permit": "I-renew ang permit sa negosyo",
+    "emergency": "Pangayo og tabang sa emerhensiya",
+    "all": "Tan-awa ang tanang opisina ug pasilidad"
+  },
+  "about": "Mahitungod",
+  "language": "Pinulongan",
+  "site_name": "BetterLazi",
+  "site_description": "Independenteng teknolohiya alang sa komunidad sa Lazi",
+  "hero": {
+    "title": "BetterLazi",
+    "subtitle": "Kasayoran alang sa komunidad sa Lazi, Siquijor, Pilipinas.",
+    "nationalId": "Nasudnong ID",
+    "birthCertificate": "Birth Certificate",
+    "businessRegistration": "Pagparehistro sa Negosyo"
+  },
+  "services": {
+    "title": "Mga serbisyo ug kasayoran",
+    "governmentServices": "Mga serbisyo sa kagamhanan",
+    "description": "Pangitaa ang mga opisina, giya sa serbisyo, ug mga dokumento sa Lazi.",
+    "viewAll": "Tan-awa ang tanang serbisyo",
+    "viewAllCategory": "Tan-awa tanan"
+  },
+  "governmentActivity": {
+    "title": "Mga kalihokan sa kagamhanan",
+    "description": "Hibaloi ang bahin sa kagamhanan sa lungsod sa Lazi."
+  },
+  "navbar": {
+    "directory": "Direktoryo",
+    "services": "Mga serbisyo",
+    "government": "Kagamhanan",
+    "hotlines": "Mga hotline",
+    "holidays": "Mga holiday"
+  },
+  "weather": {
+    "title": "Mga update sa panahon"
+  },
+  "forex": {
+    "title": "Mga baylo sa kwarta"
+  },
+  "news": {
+    "title": "Pinakabag-ong balita ug mga update"
+  },
+  "footer": {
+    "copyright": "Gihimo gamit ang Better Local Gov ug mga kontribusyon sa komunidad niini."
+  },
+  "joinUs": {
+    "stripTitle": "Apil sa #CivicTech Revolution",
+    "stripSubtitle": "Tabang sa pagtukod sa kaugmaon sa Pilipinas ug maayong pagdumala pinaagi sa teknolohiya",
+    "joinNow": "Apil karon",
+    "discord": "Discord",
+    "bannerTitle": "Apil sa #CivicTech Revolution",
+    "bannerSubtitle": "Tabang sa pagtukod sa kaugmaon sa Pilipinas ug pagdumala pinaagi sa teknolohiya.",
+    "bannerHighlight": "Gipangulohan sa mga boluntaryo. Open source. Gipadagan sa komunidad.",
+    "joinMovement": "Apil sa among kalihukan",
+    "or": "o",
+    "joinDiscord": "Apil sa Discord",
+    "features": "Imprastraktura • Mentorship • Komunidad • Lugar sa opisina"
+  }
+}

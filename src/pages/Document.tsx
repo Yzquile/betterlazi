@@ -6,7 +6,9 @@ import Notice from '../components/ui/Notice';
 import PageList from '../components/sections/PageList';
 import { useParams } from 'react-router';
 import { useEffect, useMemo, useState } from 'react';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { defaultUrlTransform } from 'react-markdown';
+import PopulationChart from '../components/PopulationChart';
+import CorrectionLink from '../components/CorrectionLink';
 import remarkGfm from 'remark-gfm';
 import {
   loadMarkdownContent,
@@ -25,6 +27,7 @@ import SEO from '../components/SEO';
 import Container from '../components/ui/Container';
 import OnThisPage from '../components/ui/OnThisPage';
 import { extractHeadings } from '../lib/headings';
+import { useTranslation } from 'react-i18next';
 
 // A sidebar only earns its place once there is somewhere to jump to
 const MIN_SIDEBAR_HEADINGS = 2;
@@ -49,6 +52,7 @@ export default function Document({
   categoryType,
 }: DocumentProps) {
   const { documentSlug, category } = useParams();
+  const { i18n } = useTranslation();
   const [markdownContent, setMarkdownContent] =
     useState<MarkdownContent | null>(null);
   const [nestedIndex, setNestedIndex] = useState<CategoryIndex | null>(null);
@@ -105,7 +109,8 @@ export default function Document({
         const content = await loadMarkdownContent(
           documentSlug,
           category,
-          categoryType
+          categoryType,
+          i18n.resolvedLanguage ?? 'en'
         );
         setMarkdownContent(content);
 
@@ -131,7 +136,7 @@ export default function Document({
     };
 
     loadContent();
-  }, [documentSlug, category, categoryType]);
+  }, [documentSlug, category, categoryType, i18n.resolvedLanguage]);
 
   const headings = useMemo(
     () => (markdownContent ? extractHeadings(markdownContent.body) : []),
@@ -181,6 +186,9 @@ export default function Document({
             </div>
           )}
           <PageList pages={nestedIndex.pages} layout={nestedIndex.layout} />
+          <CorrectionLink
+            title={nestedIndex.title ?? documentSlug ?? 'Government directory'}
+          />
         </Section>
       </>
     );
@@ -191,7 +199,12 @@ export default function Document({
   }
 
   const title = markdownContent.title ?? humanize(documentSlug ?? '');
-  const showSidebar = headings.length >= MIN_SIDEBAR_HEADINGS;
+  const showSidebar =
+    headings.length >= (categoryType === 'service' ? 1 : MIN_SIDEBAR_HEADINGS);
+  const isPopulationReport =
+    categoryType === 'government' &&
+    category === 'reports-and-statistics' &&
+    documentSlug === 'population-and-barangays';
 
   return (
     <>
@@ -241,10 +254,28 @@ export default function Document({
           <article className="markdown-content min-w-0 max-w-[820px] [&>h2:first-child]:mt-0">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
-              components={markdownComponents}
+              urlTransform={url =>
+                url === 'tel:911' ? url : defaultUrlTransform(url)
+              }
+              components={{
+                ...markdownComponents,
+                ...(isPopulationReport && {
+                  table: ({ node, children }) => (
+                    <>
+                      <PopulationChart node={node} />
+                      <markdownComponents.table>
+                        {children}
+                      </markdownComponents.table>
+                    </>
+                  ),
+                }),
+              }}
             >
               {markdownContent.body}
             </ReactMarkdown>
+            <div className="mt-8 border-t border-ed-rule pt-4">
+              <CorrectionLink title={title} />
+            </div>
           </article>
         </div>
       </Container>

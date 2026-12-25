@@ -1,9 +1,20 @@
 {
-  "site_name": "Lapu Lapu City Portal",
-  "site_description": "A community-run portal for the Lapu Lapu City",
+  "tasks": {
+    "heading": "How do I…?",
+    "clinic": "Find a clinic",
+    "hall": "Contact Municipal Hall",
+    "training": "Ask about training",
+    "permit": "Renew a business permit",
+    "emergency": "Get emergency help",
+    "all": "Browse all offices and facilities"
+  },
+  "about": "About",
+  "language": "Language",
+  "site_name": "BetterLazi",
+  "site_description": "Independent civic technology for Lazi",
   "hero": {
-    "title": "Welcome to BetterGov.ph",
-    "subtitle": "A community-run portal to find information of the Lapu Lapu City Government",
+    "title": "BetterLazi",
+    "subtitle": "Community information for the Municipality of Lazi, Siquijor, Philippines.",
     "nationalId": "National ID",
     "birthCertificate": "Birth Certificate",
     "businessRegistration": "Business Registration"
@@ -11,13 +22,13 @@
   "services": {
     "title": "Services & Information",
     "governmentServices": "Government Services",
-    "description": "Access official government services quickly and easily. Find what you need for citizenship, business, education, and more.",
+    "description": "Find public office contacts, service guidance and source documents for Lazi.",
     "viewAll": "View All Services",
     "viewAllCategory": "View All"
   },
   "governmentActivity": {
     "title": "Government Activity",
-    "description": "Stay updated with the latest government activities and announcements."
+    "description": "Explore information about the municipal government of Lazi."
   },
   "weather": {
     "title": "Weather Updates"
@@ -29,9 +40,10 @@
     "title": "Latest News & Updates"
   },
   "footer": {
-    "copyright": "© 2025 BetterGov. All content is public domain unless otherwise specified."
+    "copyright": "Built with Better Local Gov and contributions from its open-source community."
   },
   "navbar": {
+    "directory": "Directory",
     "government": "Government",
     "services": "Services",
     "hotlines": "Hotlines",

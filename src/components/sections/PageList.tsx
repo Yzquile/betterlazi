@@ -1,5 +1,6 @@
 import LinkCard from '../ui/LinkCard';
 import type { Subcategory } from '../../data/yamlLoader';
+import { translateContent } from '../../lib/contentTranslation';
 
 interface PageListProps {
   pages: Subcategory[];
@@ -29,24 +30,28 @@ export default function PageList({
           <LinkCard
             key={page.slug}
             to={`${basePath}/${page.slug}`}
-            eyebrow={eyebrow}
-            title={page.name}
-            description={page.description}
+            eyebrow={translateContent(eyebrow)}
+            title={translateContent(page.name)}
+            description={translateContent(page.description)}
           />
         ) : (
           <div
             key={page.slug ?? i}
             className="border border-ed-rule bg-ed-paper p-6"
           >
-            {eyebrow && <span className="eyebrow text-ed-navy">{eyebrow}</span>}
+            {eyebrow && (
+              <span className="eyebrow text-ed-navy">
+                {translateContent(eyebrow)}
+              </span>
+            )}
             <h3
               className={`font-display text-xl font-semibold text-ed-ink ${eyebrow ? 'mt-3' : ''}`}
             >
-              {page.name}
+              {translateContent(page.name)}
             </h3>
             {page.description && (
               <p className="mt-2 max-w-[620px] text-[15px] leading-relaxed text-ed-ink-2">
-                {page.description}
+                {translateContent(page.description)}
               </p>
             )}
           </div>
