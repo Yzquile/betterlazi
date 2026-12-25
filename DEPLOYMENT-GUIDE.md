@@ -41,19 +41,7 @@ In your Vercel project dashboard:
 2. **Add the following variables:**
 
 ```env
-VITE_GOVERNMENT_NAME=Your City/Municipality Name
-VITE_GOVERNMENT_TYPE=City
-VITE_REGION=Region VII
-VITE_PROVINCE=Cebu
-VITE_WEBSITE_URL=https://your-project.vercel.app
-VITE_CONTACT_EMAIL=info@your-city.gov.ph
-VITE_CONTACT_PHONE=(032) 123-4567
-VITE_FACEBOOK_URL=https://facebook.com/your-government
-VITE_TWITTER_URL=https://twitter.com/your-government
-VITE_INSTAGRAM_URL=https://instagram.com/your-government
-VITE_YOUTUBE_URL=https://youtube.com/your-government
-VITE_SITE_DESCRIPTION=Official website of Your City/Municipality
-VITE_SITE_KEYWORDS=government, local government, services, your city
+VITE_WEBSITE_URL=https://betterlazi.vercel.app
 ```
 
 ### Step 4: Deploy
@@ -65,7 +53,7 @@ VITE_SITE_KEYWORDS=government, local government, services, your city
 ### Step 5: Custom Domain (Optional)
 
 1. **Go to Settings → Domains**
-2. **Add your custom domain** (e.g., `your-city.gov.ph`)
+2. **Add your custom domain** (e.g., `betterlazi.vercel.app`)
 3. **Follow DNS configuration instructions**
 4. **Enable SSL certificate** (automatic with Vercel)
 
@@ -91,10 +79,10 @@ Once connected, Vercel will automatically deploy:
 
 ```bash
 # Build the project
-npm run build
+pnpm build
 
 # Install Netlify CLI
-npm install -g netlify-cli
+pnpm install -g netlify-cli
 
 # Deploy
 netlify deploy --prod --dir=dist
@@ -103,7 +91,7 @@ netlify deploy --prod --dir=dist
 #### Automatic Deployment
 
 1. **Connect GitHub repository to Netlify**
-2. **Set build command:** `npm run build`
+2. **Set build command:** `pnpm build`
 3. **Set publish directory:** `dist`
 4. **Add environment variables** in Netlify dashboard
 
@@ -132,10 +120,10 @@ jobs:
           node-version: '18'
 
       - name: Install dependencies
-        run: npm ci
+        run: pnpm install --frozen-lockfile
 
       - name: Build
-        run: npm run build
+        run: pnpm build
         env:
           VITE_GOVERNMENT_NAME: ${{ secrets.GOVERNMENT_NAME }}
           VITE_GOVERNMENT_TYPE: ${{ secrets.GOVERNMENT_TYPE }}
@@ -160,7 +148,7 @@ jobs:
 
 ```bash
 # Build the project
-npm run build
+pnpm build
 
 # Upload dist/ folder to your web server
 # via FTP, cPanel, or hosting provider's file manager
@@ -196,7 +184,7 @@ brew install terraform  # macOS
 
 ```bash
 # 1. Build your application
-npm run build
+pnpm build
 
 # 2. Navigate to terraform directory
 cd terraform
@@ -225,7 +213,7 @@ terraform apply
 aws_region = "ap-southeast-1"
 
 # Globally unique bucket name (lowercase, no spaces)
-bucket_name = "your-city-gov-website"
+bucket_name = "betterlazi-choose-a-unique-suffix"
 
 # Path to built files (relative to terraform directory)
 dist_folder_path = "../dist"
@@ -234,7 +222,7 @@ dist_folder_path = "../dist"
 tags = {
   Project     = "BetterLocalGov"
   Environment = "production"
-  LGU         = "Your City Name"
+  LGU         = "Municipality of Lazi"
   ManagedBy   = "Terraform"
 }
 ```
@@ -245,7 +233,7 @@ After making changes:
 
 ```bash
 # 1. Rebuild the application
-npm run build
+pnpm build
 
 # 2. Apply Terraform changes (from terraform directory)
 cd terraform
@@ -343,27 +331,21 @@ terraform destroy
 
 ```env
 # .env.local
-VITE_GOVERNMENT_NAME=Your City (Development)
 VITE_WEBSITE_URL=http://localhost:5173
-VITE_CONTACT_EMAIL=dev@your-city.gov.ph
 ```
 
 ### Staging Environment
 
 ```env
 # .env.staging
-VITE_GOVERNMENT_NAME=Your City (Staging)
-VITE_WEBSITE_URL=https://staging.your-city.gov.ph
-VITE_CONTACT_EMAIL=staging@your-city.gov.ph
+VITE_WEBSITE_URL=https://staging.betterlazi.vercel.app
 ```
 
 ### Production Environment
 
 ```env
 # .env.production
-VITE_GOVERNMENT_NAME=Your City
-VITE_WEBSITE_URL=https://your-city.gov.ph
-VITE_CONTACT_EMAIL=info@your-city.gov.ph
+VITE_WEBSITE_URL=https://betterlazi.vercel.app
 ```
 
 ## 🛡️ Security Considerations
@@ -395,7 +377,7 @@ VITE_CONTACT_EMAIL=info@your-city.gov.ph
 
 ```bash
 # Analyze bundle size
-npm run build -- --analyze
+pnpm build -- --analyze
 
 # Optimize images
 # Use WebP format when possible
@@ -437,9 +419,9 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '18'
-      - run: npm ci
-      - run: npm run lint
-      - run: npm run build
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm build
 
   deploy:
     if: github.ref == 'refs/heads/main'
@@ -450,8 +432,8 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '18'
-      - run: npm ci
-      - run: npm run build
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
       - name: Deploy to Vercel
         uses: amondnet/vercel-action@v20
         with:
@@ -469,8 +451,8 @@ jobs:
 ```bash
 # Clear cache and reinstall
 rm -rf node_modules package-lock.json
-npm install
-npm run build
+pnpm install
+pnpm build
 ```
 
 #### Environment Variables Not Loading
@@ -495,7 +477,7 @@ npm run build
 ### Getting Help
 
 1. **Check deployment logs** in your platform dashboard
-2. **Test locally** with production build: `npm run preview`
+2. **Test locally** with production build: `pnpm preview`
 3. **Verify environment variables** are set correctly
 4. **Check network connectivity** and DNS settings
 5. **Contact support** for your hosting platform

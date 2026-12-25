@@ -1,5 +1,47 @@
 # Content Management Guide for Non-Technical Users
 
+## BetterLazi service guides
+
+To update an existing service, edit its Markdown file under
+`content/services/<category>/<service-slug>.md`. Use the headings in
+[the service guide template](docs/service-guide-template.md). The application
+automatically renders these headings and builds the “On this page” navigation.
+Every Services guide should contain meaningful level-two headings (`## Heading`).
+These become sticky section links on desktop and a collapsible contents list
+above the article on mobile. New headings appear automatically.
+Keep dated source links and retain a pending notice for any unverified detail.
+
+For a new service in an existing category:
+
+1. Copy the template into that category folder with a descriptive lowercase filename, such as `request-a-certificate.md`.
+2. Edit the category's `index.yaml` and add a page entry. The slug must match the filename without `.md`.
+3. Run `pnpm build` to check the page and regenerate local search.
+4. If Meilisearch is configured, run `pnpm index-content` with the server-side credentials to refresh its separate index.
+
+```yaml
+pages:
+  - name: Request a certificate
+    slug: request-a-certificate
+    description: Requirements and application steps.
+```
+
+Append the entry to the existing `pages` list. Preserve existing entries.
+The resulting address is `/services/<category>/request-a-certificate`.
+
+For a completely new category, also add its label, slug, description and icon
+to `src/data/services.yaml`, then import its `index.yaml?raw` and register the
+slug in `src/data/yamlLoader.ts`.
+
+Shared public phone numbers and emails live in `src/data/publicContacts.json`.
+Existing guides reference them using tokens such as `{RHU_PHONE}`.
+The directory's office records, source dates and links live in
+`src/data/directory.ts`. Update those records when the same office changes.
+Private maintainer contacts belong in ignored local environment configuration.
+
+Information pages such as historical project reports, national waste guidance
+and emergency advisories can keep their own article structure. Use the service
+template for transactions, applications, enrollment and service requests.
+
 This guide will help you edit and manage content for the Better Local Government website using GitHub's web interface, without needing to install any software or use command-line tools.
 
 ## Table of Contents
@@ -184,21 +226,7 @@ pages:
 
 ### Using Dynamic Data in Department Pages
 
-Department pages support `{PLACEHOLDER}` tokens that are automatically replaced with values from a companion JSON file of the same name. For example, `executive.md` can reference `{MAYOR}` and `{GOVERNMENT_NAME}`, which are defined in `executive.json`:
-
-```json
-{
-  "GOVERNMENT_NAME": "Lapu Lapu City",
-  "MAYOR": "Ma. Cynthia K. Chan",
-  "MAYOR_HE_SHE": "she",
-  "HONORIFIC_TITLE": "Honorable",
-  "VICE_MAYOR": "Celedonio B. Sitoy",
-  "VICE_MAYOR_HE_SHE": "he",
-  "YEAR_ELECTED": "2022"
-}
-```
-
-To update official names or titles, **edit only the JSON file** — the markdown content updates automatically. If no JSON file exists, placeholders fall back to environment variables (`VITE_MAYOR`, etc.) or are left as-is.
+Department pages support `{PLACEHOLDER}` tokens from public companion JSON files of the same name. Unknown tokens remain visible. Cite a dated source when publishing an official’s name or title.
 
 > **Note:** Adding a brand-new government _category_ (e.g., a section alongside `departments`) requires a developer to register it in `src/data/government.yaml` and `src/data/yamlLoader.ts`.
 
@@ -257,7 +285,7 @@ _Italic text_
 ### Horizontal Lines
 
 ```markdown
----
+***
 ```
 
 ### Blockquotes

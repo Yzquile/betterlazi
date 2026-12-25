@@ -1,3 +1,5 @@
+> Historical Better Local Gov documentation. For this initialized BetterLazi repository, follow [the project README](README.md).
+
 # 🏛️ Local Government Website Starter Kit
 
 A modern, multilingual, and accessible website template designed specifically for local government units (LGUs) in the Philippines. Built with React, TypeScript, and Tailwind CSS.
@@ -45,7 +47,7 @@ A modern, multilingual, and accessible website template designed specifically fo
 4. **Install dependencies**
 
    ```bash
-   npm install
+   pnpm install
    # or
    yarn install
    ```
@@ -59,19 +61,19 @@ A modern, multilingual, and accessible website template designed specifically fo
    Edit `.env.local` with your government information:
 
    ```env
-   VITE_GOVERNMENT_NAME="Your City/Municipality Name"
-   VITE_GOVERNMENT_TYPE="City" # or "Municipality"
-   VITE_REGION="Region VII"
-   VITE_PROVINCE="Cebu"
-   VITE_WEBSITE_URL="https://your-website.gov.ph"
-   VITE_CONTACT_EMAIL="info@your-website.gov.ph"
-   VITE_CONTACT_PHONE="(032) 123-4567"
+   VITE_GOVERNMENT_NAME="Municipality of Lazi"
+   VITE_GOVERNMENT_TYPE=Municipality # or "Municipality"
+   VITE_REGION="Negros Island Region (NIR)"
+   VITE_PROVINCE="Siquijor"
+   VITE_WEBSITE_URL="https://betterlazi.vercel.app"
+
+
    ```
 
 6. **Start development server**
 
    ```bash
-   npm run dev
+   pnpm dev
    # or
    yarn dev
    ```
@@ -115,12 +117,12 @@ colors: {
 Edit `src/data/government.yaml`:
 
 ```yaml
-name: 'Your City/Municipality Name'
+name: 'Municipality of Lazi'
 type: 'City' # or "Municipality"
-region: 'Region VII'
-province: 'Cebu'
-mayor: "Your Mayor's Name"
-vice_mayor: "Your Vice Mayor's Name"
+region: 'Negros Island Region (NIR)'
+province: 'Siquijor'
+mayor: 'Phil Moore D. Largo'
+vice_mayor: 'Michael O. Omictin'
 established: '1950'
 population: '500,000'
 area: '58.10 km²'
@@ -162,7 +164,7 @@ categories:
 Each service page should follow this structure:
 
 ```markdown
-# Service Title — Your City Name
+# Service Title — Municipality of Lazi
 
 Brief description of the service.
 
@@ -243,13 +245,13 @@ Brief description of the service.
    Set these in your Vercel project settings:
 
    ```
-   VITE_GOVERNMENT_NAME=Your City Name
-   VITE_GOVERNMENT_TYPE=City
+   VITE_GOVERNMENT_NAME=Municipality of Lazi
+   VITE_GOVERNMENT_TYPE=Municipality
    VITE_REGION=Your Region
    VITE_PROVINCE=Your Province
    VITE_WEBSITE_URL=https://your-domain.vercel.app
-   VITE_CONTACT_EMAIL=info@your-city.gov.ph
-   VITE_CONTACT_PHONE=(032) 123-4567
+
+
    ```
 
 3. **Deploy**
@@ -261,14 +263,14 @@ Brief description of the service.
 #### Netlify
 
 ```bash
-npm run build
+pnpm build
 # Upload dist/ folder to Netlify
 ```
 
 #### GitHub Pages
 
 ```bash
-npm run build
+pnpm build
 # Push dist/ folder to gh-pages branch
 ```
 
@@ -276,13 +278,13 @@ npm run build
 
 ### Available Scripts
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-- `npm run lint:fix` - Fix ESLint issues
-- `npm run format` - Format code with Prettier
-- `npm run convert-yaml` - Convert YAML to JSON
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm preview` - Preview production build
+- `pnpm lint` - Run ESLint
+- `pnpm lint:fix` - Fix ESLint issues
+- `pnpm format` - Format code with Prettier
+- `pnpm convert-yaml` - Convert YAML to JSON
 
 ### Project Structure
 
@@ -312,7 +314,7 @@ src/
 3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
 4. **Create a content branch**: `git checkout -b content/update-health-services`
 5. **Edit content files** in `content/`
-6. **Test your changes**: `npm run dev`
+6. **Test your changes**: `pnpm dev`
 7. **Submit a pull request**
 
 ### For Developers
@@ -322,7 +324,7 @@ src/
 3. **Add upstream remote**: `git remote add upstream https://github.com/iyanski/betterlocalgov.git`
 4. **Create a feature branch**: `git checkout -b feature/new-component`
 5. **Make your changes**
-6. **Run tests**: `npm run lint && npm run build`
+6. **Run tests**: `pnpm lint && pnpm build`
 7. **Submit a pull request**
 
 ### Keeping Your Fork Updated

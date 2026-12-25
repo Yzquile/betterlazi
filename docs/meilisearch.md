@@ -1,6 +1,6 @@
 # Meilisearch Setup and Integration
 
-This guide covers everything needed to run Meilisearch with betterlocalgov — from spinning up a server to keeping the content index current.
+This guide covers everything needed to run Meilisearch with BetterLazi — from spinning up a server to keeping the content index current.
 
 ---
 
@@ -8,7 +8,7 @@ This guide covers everything needed to run Meilisearch with betterlocalgov — f
 
 - Node.js 18+ (already required by the project)
 - A running Meilisearch instance (local or cloud — see below)
-- Project dependencies installed (`npm install`)
+- Project dependencies installed (`pnpm install`)
 
 ---
 
@@ -92,7 +92,7 @@ Alternatively, use the master key itself as `MEILISEARCH_ADMIN_KEY` during local
 Run the indexing script after your Meilisearch instance is up and your `.env` is configured:
 
 ```bash
-npm run index-content
+pnpm index-content
 ```
 
 The script (`scripts/index-content.mjs`) does the following:
@@ -113,7 +113,7 @@ Meilisearch indexes asynchronously. The task will be processed within seconds; s
 
 ### When to re-run
 
-Re-run `npm run index-content` whenever you:
+Re-run `pnpm index-content` whenever you:
 
 - Add or remove a markdown file under `content/`
 - Edit the title or body of an existing markdown file
@@ -155,7 +155,7 @@ The Meilisearch index is not updated automatically when markdown files change. Y
 **Git pre-commit hook** — add to `.husky/pre-commit` or `.git/hooks/pre-commit`:
 
 ```bash
-npm run index-content
+pnpm index-content
 ```
 
 This ensures the index is refreshed before every commit that might include content changes.
@@ -164,7 +164,7 @@ This ensures the index is refreshed before every commit that might include conte
 
 ```yaml
 - name: Index content
-  run: npm run index-content
+  run: pnpm index-content
   env:
     VITE_MEILISEARCH_HOST: ${{ secrets.VITE_MEILISEARCH_HOST }}
     MEILISEARCH_ADMIN_KEY: ${{ secrets.MEILISEARCH_ADMIN_KEY }}
@@ -176,7 +176,7 @@ The `VITE_MEILISEARCH_SEARCH_KEY` is not needed by the indexing script and can b
 
 ## Troubleshooting
 
-**`ECONNREFUSED` or `fetch failed` when running `npm run index-content`**
+**`ECONNREFUSED` or `fetch failed` when running `pnpm index-content`**
 
 Meilisearch is not running or is not reachable at `VITE_MEILISEARCH_HOST`. Confirm the server is up:
 
@@ -193,7 +193,7 @@ If using Docker, check that the container is running: `docker ps | grep meilisea
 
 **Search page returns no results**
 
-The index is empty or stale. Run `npm run index-content` and wait a few seconds for the indexing task to complete, then search again.
+The index is empty or stale. Run `pnpm index-content` and wait a few seconds for the indexing task to complete, then search again.
 
 **Search page shows a network error in the browser console**
 
@@ -202,3 +202,19 @@ The index is empty or stale. Run `npm run index-content` and wait a few seconds 
 **Using the admin key as the search key**
 
 This works technically but grants any browser visitor full write access to your Meilisearch instance. Always use a search-only key for `VITE_MEILISEARCH_SEARCH_KEY`. Generate one via the Meilisearch dashboard or the `/keys` API.
+
+## BetterLazi local search
+
+Development startup and production builds regenerate public/search-index.json from
+the registered service and government category indexes and the directory records.
+Add new guide pages to their category index.yaml and register new categories in
+the application's yamlLoader before publishing. Rebuild after content edits.
+
+Site search uses Meilisearch when configured and falls back to the generated local
+index on connection errors. Directory entries are included in both modes.
+Use Node.js 24 or later for the indexing script.
+
+After publishing content changes, run pnpm index-content with the server-side
+MEILISEARCH_HOST and MEILISEARCH_ADMIN_KEY configured to refresh Meilisearch.
+The public browser key must be a search-only key. Remote synchronization is a
+separate publishing step. Deleted remote documents require removal from that index.
