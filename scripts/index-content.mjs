@@ -17,6 +17,10 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import * as yaml from 'js-yaml';
 import 'dotenv/config';
+import { writeFileSync } from 'fs';
+import { offices } from '../src/data/directory.ts';
+import schools from '../src/data/schools.json' with { type: 'json' };
+import contacts from '../src/data/publicContacts.json' with { type: 'json' };
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -68,7 +72,10 @@ function loadMarkdownPages(dir, categorySlug, categoryName, type) {
   for (const page of pages) {
     const mdPath = join(ROOT, `content/${dir}/${categorySlug}/${page.slug}.md`);
     try {
-      const raw = readFileSync(mdPath, 'utf8');
+      const raw = readFileSync(mdPath, 'utf8').replace(
+        /\{([A-Z0-9_]+)\}/g,
+        (token, key) => contacts[key] ?? token
+      );
       const title = extractTitle(raw) || page.name;
       const description = extractDescription(raw) || page.description || '';
       documents.push({
@@ -115,6 +122,26 @@ async function indexContent() {
     }
   }
 
+  documents.push(...offices.map(office => ({
+    id: 'directory-' + office.id,
+    title: office.name,
+    description: office.barangay + ', Lazi, Siquijor',
+    content: [office.keywords, office.email, ...office.phones, ...office.guides.map(guide => guide.label)].join(' '),
+    type: 'directory', category: 'Directory', categorySlug: 'directory',
+    slug: office.id, url: '/directory#' + office.id,
+  })));
+  documents.push(...schools.schools.map(school => ({
+    id: 'school-' + school.id, title: school.name,
+    description: [school.sector, ...school.levels, school.locality, 'Lazi'].join(' · '),
+    content: [school.schoolId, school.barangay, school.locality, school.psgc, ...school.levels].join(' '),
+    type: 'directory', category: 'Schools', categorySlug: 'education',
+    slug: school.id, url: '/schools#' + school.id,
+  })));
+  if (process.argv.includes('--local')) {
+    writeFileSync(join(ROOT, 'public/search-index.json'), JSON.stringify(documents));
+    console.log('Generated local search index with ' + documents.length + ' entries.');
+    return;
+  }
   if (documents.length === 0) {
     console.warn('No documents found to index. Check content/ directory.');
     return;

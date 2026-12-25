@@ -90,9 +90,6 @@ async function setupStarterKit() {
     'your-city.gov.ph': websiteUrl
       .replace('https://', '')
       .replace('http://', ''),
-    'info@your-website.gov.ph': contactEmail,
-    'info@your-city.gov.ph': contactEmail,
-    '\\(032\\) 123-4567': contactPhone,
     'Region VII': region,
     Cebu: province,
     "Your Mayor\\'s Name": mayor,
@@ -131,8 +128,8 @@ VITE_PROVINCE="${province}"
 
 # Website Information
 VITE_WEBSITE_URL="${websiteUrl}"
-VITE_CONTACT_EMAIL="${contactEmail}"
-VITE_CONTACT_PHONE="${contactPhone}"
+CONTACT_EMAIL="${contactEmail}"
+CONTACT_PHONE="${contactPhone}"
 
 # Social Media (Optional)
 VITE_FACEBOOK_URL="https://facebook.com/your-government"
@@ -141,7 +138,7 @@ VITE_INSTAGRAM_URL="https://instagram.com/your-government"
 VITE_YOUTUBE_URL="https://youtube.com/your-government"
 
 # SEO
-VITE_SITE_DESCRIPTION="Official website of ${governmentName}"
+VITE_SITE_DESCRIPTION="Independent community information for ${governmentName}"
 VITE_SITE_KEYWORDS="government, local government, services, ${governmentName.toLowerCase()}"
 VITE_OG_IMAGE_URL="${websiteUrl}/og-image.jpg"
 VITE_TWITTER_HANDLE="@your-government"
@@ -204,7 +201,7 @@ pages:
   );
   console.log('2. Customize the content in content/ with your local services');
   console.log('3. Update images and branding in public/ folder');
-  console.log('4. Run "npm run dev" to start development server');
+  console.log('4. Run "pnpm dev" to start development server');
   console.log('5. Follow the DEPLOYMENT-GUIDE.md to deploy your website');
 
   console.log('\n📚 Documentation:');

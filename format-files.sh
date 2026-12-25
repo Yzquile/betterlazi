@@ -2,5 +2,5 @@
 # Format all files with Prettier using 2-space indentation
 
 echo "Formatting all files with Prettier..."
-npx prettier --write .
+pnpm exec prettier --write .
 echo "Formatting complete!"
