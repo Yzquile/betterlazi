@@ -1,3 +1,4 @@
+import { site } from '../data/site';
 import { useParams } from 'react-router';
 import {
   serviceCategories,
@@ -37,12 +38,12 @@ const Services: React.FC = () => {
       <>
         <SEO
           title="Services"
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
+          description={`Service topics in the ${site.government}, ${site.province}.`}
           keywords="government services, public services, local government, civic services"
         />
         <ServicesSection
-          title={`All local government services`}
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
+          title={`Service topics`}
+          description={`Service topics in the ${site.government}, ${site.province}.`}
         />
       </>
     );

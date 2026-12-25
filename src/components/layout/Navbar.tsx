@@ -1,23 +1,17 @@
+import { site } from '../../data/site';
 import React, { useEffect, useRef, useState } from 'react';
-import {
-  X,
-  Menu,
-  ChevronDown,
-  Globe,
-  Search,
-  CheckCircle2,
-} from 'lucide-react';
+import { X, Menu, ChevronDown, Globe, Search } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
 import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages';
-import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
+import betterLaziLogo from '../../assets/betterlazi-icon-blue.svg';
+import EmergencyStrip from './EmergencyStrip';
 
 const utilityLinks = [
-  { label: 'Join Us', href: 'https://bettergov.ph/join-us' },
-  { label: 'About BetterGov', href: 'https://bettergov.ph/about' },
+  { label: 'Join Us', href: site.repository },
   { label: 'Official Gov.ph', href: 'https://www.gov.ph' },
   { label: 'Hotlines', href: 'https://bettergov.ph/philippines/hotlines' },
 ];
@@ -33,6 +27,19 @@ const Navbar: React.FC = () => {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const { t, i18n } = useTranslation('common');
   const headerRef = useRef<HTMLElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const escapeMenu = (event: KeyboardEvent) => {
+      if (event.key === 'Escape' && isOpen) {
+        setIsOpen(false);
+        setActiveMenu(null);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', escapeMenu);
+    return () => document.removeEventListener('keydown', escapeMenu);
+  }, [isOpen]);
 
   // Publish the sticky header's height so in-page anchors and sticky
   // sidebars can clear it (see --header-height in index.css).
@@ -51,7 +58,9 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navLabel = (label: string) =>
-    t(`navbar.${label.replace(' ', '').toLowerCase()}`);
+    t(`navbar.${label.replace(' ', '').toLowerCase()}`, {
+      defaultValue: label,
+    });
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);
@@ -75,9 +84,9 @@ const Navbar: React.FC = () => {
 
   const languageSelect = (className: string) => (
     <select
-      value={i18n.language}
+      value={i18n.resolvedLanguage ?? 'en'}
       onChange={e => changeLanguage(e.target.value as LanguageType)}
-      aria-label="Language"
+      aria-label={t('language')}
       className={className}
     >
       {Object.entries(LANGUAGES).map(([code, lang]) => (
@@ -93,6 +102,7 @@ const Navbar: React.FC = () => {
       ref={headerRef}
       className="sticky top-0 z-50 border-b border-ed-rule bg-ed-paper"
     >
+      <EmergencyStrip />
       {/* Utility strip */}
       <div className="bg-ed-navy-2 text-white">
         <Container className="flex h-9 items-center justify-between gap-4">
@@ -128,12 +138,14 @@ const Navbar: React.FC = () => {
             className="flex items-center gap-3 no-underline"
             onClick={closeMenu}
           >
-            <CheckCircle2
-              className="h-10 w-10 shrink-0 text-ed-navy max-md:h-8 max-md:w-8"
-              aria-hidden
+            <img
+              src={betterLaziLogo}
+              alt=""
+              className="h-10 w-10 shrink-0 object-contain max-md:h-8 max-md:w-8"
+              aria-hidden="true"
             />
             <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {import.meta.env.VITE_GOVERNMENT_NAME}
+              {site.name}
             </span>
           </Link>
           <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
@@ -141,7 +153,7 @@ const Navbar: React.FC = () => {
           </p>
         </div>
 
-        {isMeilisearchEnabled && (
+        {
           <Link
             to="/search"
             className="hidden h-11 items-center gap-2.5 border border-ed-navy px-5 text-sm font-medium text-ed-navy no-underline transition-colors hover:bg-ed-navy hover:text-white lg:inline-flex"
@@ -149,13 +161,15 @@ const Navbar: React.FC = () => {
             <Search className="h-4 w-4" aria-hidden />
             Search
           </Link>
-        )}
+        }
 
         {/* Mobile menu button */}
         <button
+          ref={menuButtonRef}
           onClick={toggleMenu}
           aria-expanded={isOpen}
-          className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
+          aria-controls="mobile-navigation"
+          className="inline-flex min-h-11 min-w-11 items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
         >
           <span className="sr-only">
             {isOpen ? 'Close main menu' : 'Open main menu'}
@@ -169,7 +183,10 @@ const Navbar: React.FC = () => {
       </Container>
 
       {/* Desktop navigation */}
-      <nav className="hidden border-t border-ed-rule lg:block">
+      <nav
+        aria-label="Main navigation"
+        className="hidden border-t border-ed-rule lg:block"
+      >
         <Container className="flex items-center">
           {mainNavigation.map(item => (
             <div key={item.label} className="group relative">
@@ -181,13 +198,12 @@ const Navbar: React.FC = () => {
               </Link>
               {item.children && (
                 <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                  <div role="menu" aria-orientation="vertical">
+                  <div>
                     {item.children.map(child => (
                       <Link
                         key={child.label}
                         to={child.href}
                         className="block px-4 py-2.5 text-sm text-ed-ink-2 no-underline hover:bg-ed-navy-tint hover:text-ed-navy"
-                        role="menuitem"
                       >
                         {child.label}
                       </Link>
@@ -198,14 +214,15 @@ const Navbar: React.FC = () => {
             </div>
           ))}
           <Link to="/about" className={navLinkClass}>
-            About
+            {t('about')}
           </Link>
         </Container>
       </nav>
 
       {/* Mobile menu */}
       <div
-        className={`border-t border-ed-rule bg-ed-paper lg:hidden ${isOpen ? 'block' : 'hidden'}`}
+        id="mobile-navigation"
+        className={`max-h-[60dvh] overflow-y-auto border-t border-ed-rule bg-ed-paper lg:hidden ${isOpen ? 'block' : 'hidden'}`}
       >
         <Container className="space-y-1 px-0 py-3">
           {mainNavigation.map(item =>
@@ -251,13 +268,13 @@ const Navbar: React.FC = () => {
             )
           )}
           <Link to="/about" onClick={closeMenu} className={mobileLinkClass}>
-            About
+            {t('about')}
           </Link>
-          {isMeilisearchEnabled && (
+          {
             <Link to="/search" onClick={closeMenu} className={mobileLinkClass}>
               Search
             </Link>
-          )}
+          }
           <div className="mt-2 flex items-center gap-2 border-t border-ed-rule px-4 pt-4">
             <Globe className="h-5 w-5 text-ed-ink-2" aria-hidden />
             {languageSelect(

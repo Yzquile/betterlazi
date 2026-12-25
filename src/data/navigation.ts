@@ -13,6 +13,10 @@ interface Category {
 }
 
 export const mainNavigation: NavigationItem[] = [
+  { label: 'Directory', href: '/directory' },
+  { label: 'Barangays', href: '/barangays' },
+  { label: 'Map', href: '/map' },
+  { label: 'Statistics', href: '/statistics' },
   {
     label: 'Services',
     href: '/services',
@@ -23,7 +27,7 @@ export const mainNavigation: NavigationItem[] = [
   },
   {
     label: 'Government',
-    href: '/government/departments',
+    href: '/government',
   },
 ];
 
@@ -31,14 +35,7 @@ export const footerNavigation = {
   mainSections: [
     {
       title: 'About',
-      links: [
-        { label: 'About the Portal', href: '/about' },
-        // { label: 'Privacy Policy', href: '/privacy' },
-        // { label: 'Terms of Use', href: '/terms' },
-        { label: 'Accessibility', href: '/accessibility' },
-        { label: 'Contact Us', href: '/about' },
-        { label: 'Community Discord', href: '/discord' },
-      ],
+      links: [{ label: 'About BetterLazi', href: '/about' }],
     },
     {
       title: 'Services',
@@ -50,8 +47,6 @@ export const footerNavigation = {
             label: category.category,
             href: `/services/${category.slug}`,
           })),
-        { label: 'Hotlines', href: '/philippines/hotlines' },
-        { label: 'Holidays', href: '/philippines/holidays' },
       ],
     },
     {
@@ -69,11 +64,5 @@ export const footerNavigation = {
         },
       ],
     },
-  ],
-  socialLinks: [
-    { label: 'Facebook', href: 'https://facebook.com/govph' },
-    { label: 'Twitter', href: 'https://twitter.com/govph' },
-    { label: 'Instagram', href: 'https://instagram.com/govph' },
-    { label: 'YouTube', href: 'https://youtube.com/govph' },
   ],
 };

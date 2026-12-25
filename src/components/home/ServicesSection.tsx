@@ -16,7 +16,7 @@ export default function ServicesSection({
   return (
     <Section>
       <SectionHeader
-        label="Services"
+        label={t('navbar.services')}
         title={title || t('services.title')}
         description={description || t('services.description')}
       />

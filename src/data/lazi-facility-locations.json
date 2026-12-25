@@ -1,0 +1,54 @@
+{
+  "license": "ODbL 1.0",
+  "attribution": "OpenStreetMap contributors",
+  "source": "https://github.com/BetterSiquijor/BetterSiquijor/blob/main/data/records/facility-osm.json",
+  "imported": "2026-12-12",
+  "locations": [
+    {
+      "id": "lazi-medicare-community-hospital",
+      "name": "Lazi Medicare Community Hospital",
+      "address": "Nagerong, Lazi, Siquijor",
+      "psgc": "1806103010",
+      "lat": 9.1373821,
+      "lon": 123.6570662,
+      "osmUrl": "https://www.openstreetmap.org/way/684490171",
+      "directions": "https://www.google.com/maps/search/?api=1&query=9.1373821,123.6570662",
+      "guide": "/directory#community-hospital"
+    },
+    {
+      "id": "lazi-police",
+      "name": "Lazi police station",
+      "address": "Tigbawan, Lazi, Siquijor",
+      "psgc": "1806103015",
+      "lat": 9.1288837,
+      "lon": 123.6333238,
+      "osmUrl": "https://www.openstreetmap.org/way/711594076",
+      "directions": "https://www.google.com/maps/search/?api=1&query=9.1288837,123.6333238",
+      "guide": "/directory#police-station"
+    },
+    {
+      "id": "fire-lazi",
+      "name": "Lazi fire station",
+      "address": "Lazi, Siquijor",
+      "psgc": "",
+      "lat": 9.1285494,
+      "lon": 123.6335257,
+      "osmUrl": "https://www.openstreetmap.org/node/3870437515",
+      "directions": "https://www.google.com/maps/search/?api=1&query=9.1285494,123.6335257",
+      "guide": "/services/disaster-preparedness/lazi-hotlines"
+    },
+    {
+      "id": "rhu-lazi",
+      "name": "Rural Health Unit / Primary Care Facility",
+      "address": "Tigbawan, Lazi, Siquijor",
+      "psgc": "1806103015",
+      "lat": 9.1272301,
+      "lon": 123.6345008,
+      "osmUrl": "https://www.openstreetmap.org/way/717902066",
+      "directions": "https://www.google.com/maps/search/?api=1&query=9.1272301,123.6345008",
+      "guide": "/directory#rural-health-unit"
+    }
+  ],
+  "sourceReviewDate": "2026-11-21",
+  "notes": "Approximate OSM reference points recorded by upstream review. Direct API refresh returned HTTP 429 on import; the last reviewed coordinates were retained."
+}

@@ -17,7 +17,7 @@ export interface SearchHit {
   id: string;
   title: string;
   description: string;
-  type: 'service' | 'government';
+  type: 'service' | 'government' | 'directory';
   category: string;
   categorySlug: string;
   slug: string;

@@ -3,12 +3,18 @@ import { HelmetProvider } from 'react-helmet-async';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Home from './pages/Home';
+import Directory from './pages/Directory';
+import Map from './pages/Map';
+import About from './pages/About';
+import Schools from './pages/Schools';
+import Barangays from './pages/Barangays';
+import Barangay from './pages/Barangay';
 import ScrollToTop from './components/ui/ScrollToTop';
 import Services from './pages/Services';
 import Document from './pages/Document';
 import Government from './pages/Government';
+import Statistics from './pages/Statistics';
 import Search from './pages/Search';
-import { isMeilisearchEnabled } from './lib/meilisearch';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
 function App() {
@@ -17,28 +23,45 @@ function App() {
       <Router>
         <NuqsAdapter>
           <div className="min-h-screen flex flex-col">
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-ed-paper focus:p-4 focus:text-ed-navy"
+            >
+              Skip to main content
+            </a>
             <Navbar />
             <ScrollToTop />
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/services/:category" element={<Services />} />
-              <Route path="/services" element={<Services />} />
-              <Route
-                path="/services/:category/:documentSlug"
-                element={<Document categoryType="service" />}
-              />
-              <Route path="/government/:category" element={<Government />} />
-              <Route path="/government" element={<Government />} />
-              <Route
-                path="/government/:category/:documentSlug"
-                element={<Document categoryType="government" />}
-              />
-              {isMeilisearchEnabled && (
+            <div
+              id="main-content"
+              tabIndex={-1}
+              className="flex flex-1 flex-col scroll-mt-40"
+            >
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/directory" element={<Directory />} />
+                <Route path="/map" element={<Map />} />
+                <Route path="/about" element={<About />} />
+                <Route path="/schools" element={<Schools />} />
+                <Route path="/barangays" element={<Barangays />} />
+                <Route path="/barangays/:psgc" element={<Barangay />} />
+                <Route path="/services/:category" element={<Services />} />
+                <Route path="/services" element={<Services />} />
+                <Route
+                  path="/services/:category/:documentSlug"
+                  element={<Document categoryType="service" />}
+                />
+                <Route path="/statistics" element={<Statistics />} />
+                <Route path="/government/:category" element={<Government />} />
+                <Route path="/government" element={<Government />} />
+                <Route
+                  path="/government/:category/:documentSlug"
+                  element={<Document categoryType="government" />}
+                />
                 <Route path="/search" element={<Search />} />
-              )}
-              <Route path="/:lang/:documentSlug" element={<Document />} />
-              <Route path="/:documentSlug" element={<Document />} />
-            </Routes>
+                <Route path="/:lang/:documentSlug" element={<Document />} />
+                <Route path="/:documentSlug" element={<Document />} />
+              </Routes>
+            </div>
             <Footer />
           </div>
         </NuqsAdapter>

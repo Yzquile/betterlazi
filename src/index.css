@@ -112,6 +112,96 @@
 }
 
 /* Checklist styling */
+.essential-map-marker {
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--color-ed-paper);
+  border-radius: 50%;
+  background: var(--color-ed-red);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 1px 4px #0004;
+}
+
+@keyframes hotline-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.hotline-bar {
+  @apply relative z-40 bg-ed-red px-2 text-white;
+}
+.hotline-desktop-row {
+  @apply mx-auto hidden min-h-9 max-w-page flex-wrap items-center justify-center gap-1 py-0.5 lg:flex;
+}
+.hotline-mobile-row {
+  @apply flex min-h-10 items-center lg:hidden;
+}
+.hotline-window {
+  @apply min-w-0 flex-1 overflow-x-auto;
+  touch-action: pan-x;
+  scrollbar-width: none;
+}
+.hotline-window::-webkit-scrollbar {
+  display: none;
+}
+.hotline-track {
+  @apply flex w-max;
+  animation: hotline-scroll 32s linear infinite;
+}
+.hotline-window.is-paused .hotline-track,
+.hotline-window:focus-within .hotline-track {
+  animation-play-state: paused;
+}
+.hotline-loop-set {
+  @apply flex shrink-0 items-center gap-2 pr-2;
+}
+.hotline-pill-group {
+  @apply inline-flex shrink-0 items-stretch;
+}
+.hotline-pill {
+  @apply inline-flex min-h-8 items-center gap-1 whitespace-nowrap bg-white/15 px-2 text-[11px] font-semibold text-white no-underline transition-colors hover:bg-white/25 focus-visible:outline-white;
+}
+.hotline-more {
+  @apply inline-flex min-h-8 min-w-8 items-center justify-center border-l border-white/30 bg-white/15 text-white hover:bg-white/25 focus-visible:outline-white;
+}
+.hotline-pause {
+  @apply inline-flex min-h-10 min-w-10 items-center justify-center border-l border-white/30 text-white lg:hidden;
+}
+.hotline-dropdown {
+  @apply fixed z-[100] min-w-56 border border-ed-rule bg-ed-paper p-1 text-ed-ink shadow-lg;
+}
+.hotline-dropdown-link {
+  @apply block min-h-11 px-3 py-3 font-semibold text-ed-ink no-underline hover:bg-ed-navy-tint hover:text-ed-navy focus-visible:bg-ed-navy-tint;
+}
+
+.hotline-window:focus-within .hotline-track {
+  animation: none;
+  transform: none;
+}
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+:where(a, button, input, select, textarea) {
+  scroll-margin-top: calc(var(--header-height, 10rem) + 1rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 .task-list-item {
   @apply text-base text-ed-ink-2 leading-relaxed relative flex items-start gap-3 font-sans mb-5 transition-all duration-200 border border-transparent cursor-pointer items-center;
 }

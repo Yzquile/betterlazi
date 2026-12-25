@@ -248,7 +248,11 @@ export function createMarkdownComponents(theme: TypographyTheme) {
       return (
         <a
           href={href}
-          className={theme.components.a}
+          className={
+            href === 'tel:911'
+              ? 'inline-flex min-h-12 items-center rounded-md bg-ed-red px-5 font-bold text-white no-underline hover:bg-ed-red-ink focus-visible:outline-2 focus-visible:outline-offset-4'
+              : theme.components.a
+          }
           target={isExternal ? '_blank' : undefined}
           rel={isExternal ? 'noopener noreferrer' : undefined}
           {...props}

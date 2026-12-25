@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "imported": "2026-12-12",
+    "upstreamExported": "2026-11-17",
+    "source": "https://github.com/BetterSiquijor/BetterSiquijor/blob/main/data/derived/schools.json",
+    "primarySource": "https://depednir.net/sdo_schools.php?id=21",
+    "notes": "Names and IDs matched where present in the public DepEd NIR directory. Localities are supplied records. Empty barangay codes identify unresolved locality assignments. No coordinates or OpenStreetMap data imported."
+  },
+  "schools": [
+    {
+      "id": "deped-120667",
+      "name": "Cadoldolan Elementary School",
+      "schoolId": "120667",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Cadoldolan",
+      "barangay": "",
+      "psgc": "",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120668",
+      "name": "Campalanas Elementary School",
+      "schoolId": "120668",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Campalanas",
+      "barangay": "Campalanas",
+      "psgc": "1806103001",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-303293",
+      "name": "Campalanas National High School",
+      "schoolId": "303293",
+      "sector": "Public",
+      "levels": ["Secondary"],
+      "locality": "Campalanas",
+      "barangay": "Campalanas",
+      "psgc": "1806103001",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-190001",
+      "name": "Cangclaran Elementary School",
+      "schoolId": "190001",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Cangclaran",
+      "barangay": "Cangclaran",
+      "psgc": "1806103002",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120670",
+      "name": "Cangomantong Elementary School",
+      "schoolId": "120670",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Cangomantong",
+      "barangay": "Cangomantong",
+      "psgc": "1806103003",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120672",
+      "name": "Capalasanan Elementary School",
+      "schoolId": "120672",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Capalasanan",
+      "barangay": "Capalasanan",
+      "psgc": "1806103004",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120673",
+      "name": "Dapdap Elementary School",
+      "schoolId": "120673",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Dapdap",
+      "barangay": "",
+      "psgc": "",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120674",
+      "name": "Gabayan Elementary School",
+      "schoolId": "120674",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Gabayan",
+      "barangay": "Gabayan",
+      "psgc": "1806103006",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120675",
+      "name": "Kimba Elementary School",
+      "schoolId": "120675",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Kimba",
+      "barangay": "Kimba",
+      "psgc": "1806103007",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-120676",
+      "name": "Kinamandagan Elementary School",
+      "schoolId": "120676",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Kinamandagan",
+      "barangay": "Kinamandagan",
+      "psgc": "1806103008",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-303294",
+      "name": "Kinamandagan High School",
+      "schoolId": "303294",
+      "sector": "Public",
+      "levels": ["Secondary"],
+      "locality": "Kinamandagan",
+      "barangay": "Kinamandagan",
+      "psgc": "1806103008",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-120677",
+      "name": "Lazi Central Elementary School",
+      "schoolId": "120677",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Catamboan",
+      "barangay": "Catamboan",
+      "psgc": "1806103005",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "name-lazi-child-training-center",
+      "name": "Lazi Child Training Center",
+      "schoolId": "",
+      "sector": "Private",
+      "levels": ["Kindergarten"],
+      "locality": "Catamboan",
+      "barangay": "Catamboan",
+      "psgc": "1806103005",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "name-lazi-hope-for-the-flowers-learning-center-inc",
+      "name": "Lazi Hope for the Flowers Learning Center, Inc.",
+      "schoolId": "",
+      "sector": "Private",
+      "levels": ["Kindergarten"],
+      "locality": "Tigbawan",
+      "barangay": "Tigbawan",
+      "psgc": "1806103015",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-303306",
+      "name": "DepED-Lazi National Agricultural School",
+      "schoolId": "303306",
+      "sector": "Public",
+      "levels": ["Secondary"],
+      "locality": "Tigbawan",
+      "barangay": "Tigbawan",
+      "psgc": "1806103015",
+      "primaryConfirmed": true
+    },
+    {
+      "id": "deped-303295",
+      "name": "Leon Parami High School",
+      "schoolId": "303295",
+      "sector": "Public",
+      "levels": ["Secondary"],
+      "locality": "Po-o",
+      "barangay": "Po-o",
+      "psgc": "1806103011",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-120685",
+      "name": "Po-o Elementary School",
+      "schoolId": "120685",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Po-o",
+      "barangay": "Po-o",
+      "psgc": "1806103011",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-120686",
+      "name": "Simacolong Elementary School",
+      "schoolId": "120686",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Simacolong",
+      "barangay": "Simacolong",
+      "psgc": "1806103012",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-404635",
+      "name": "St. Isidore the Farmer Catholic School",
+      "schoolId": "404635",
+      "sector": "Private",
+      "levels": ["Elementary", "Secondary"],
+      "locality": "Catamboan",
+      "barangay": "Catamboan",
+      "psgc": "1806103005",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-120687",
+      "name": "Tagmanocan Elementary School",
+      "schoolId": "120687",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Tagmanocan",
+      "barangay": "Tagmanocan",
+      "psgc": "1806103013",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-120688",
+      "name": "Tignao Elementary School",
+      "schoolId": "120688",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Tignao",
+      "barangay": "Tignao",
+      "psgc": "1806103016",
+      "primaryConfirmed": false
+    },
+    {
+      "id": "deped-190002",
+      "name": "Ytaya Elementary School",
+      "schoolId": "190002",
+      "sector": "Public",
+      "levels": ["Elementary"],
+      "locality": "Ytaya",
+      "barangay": "Ytaya",
+      "psgc": "1806103018",
+      "primaryConfirmed": false
+    }
+  ]
+}

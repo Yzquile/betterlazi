@@ -29,6 +29,7 @@ export interface CategoryIndexData {
 
 // Import the YAML file as raw text
 import servicesYamlContent from './services.yaml?raw';
+import civilDocumentsIndex from '../../content/services/civil-documents/index.yaml?raw';
 import governmentActivitiesYamlContent from './government.yaml?raw';
 
 // Import all category index files statically
@@ -45,8 +46,17 @@ import housingLandUseIndex from '../../content/services/housing-land-use/index.y
 import governmentDepartmentsIndex from '../../content/government/departments/index.yaml?raw';
 import governmentDepartmentsLegislativeIndex from '../../content/government/departments/legislative/index.yaml?raw';
 
+import reportsAndStatisticsIndex from '../../content/government/reports-and-statistics/index.yaml?raw';
+
+import newsIndex from '../../content/government/news/index.yaml?raw';
+
+import guidesAndRegulationsIndex from '../../content/government/guides-and-regulations/index.yaml?raw';
+
+import transparencyDocumentsIndex from '../../content/government/transparency-documents/index.yaml?raw';
+
 // Create a mapping of category slugs to their YAML content
 const categoryIndexMap: { [key: string]: string } = {
+  'civil-documents': civilDocumentsIndex,
   'health-services': healthServicesIndex,
   education: educationIndex,
   business: businessIndex,
@@ -57,6 +67,10 @@ const categoryIndexMap: { [key: string]: string } = {
   environment: environmentIndex,
   'disaster-preparedness': disasterPreparednessIndex,
   'housing-land-use': housingLandUseIndex,
+  'reports-and-statistics': reportsAndStatisticsIndex,
+  news: newsIndex,
+  'guides-and-regulations': guidesAndRegulationsIndex,
+  'transparency-documents': transparencyDocumentsIndex,
   departments: governmentDepartmentsIndex,
   legislative: governmentDepartmentsLegislativeIndex,
 };
