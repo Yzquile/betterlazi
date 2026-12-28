@@ -86,6 +86,10 @@ export const governmentCategories: CategoryData = yaml.load(
 export interface GovernmentOfficial {
   name: string;
   role: string;
+  href?: string;
+}
+
+export interface GovernmentExecutive extends GovernmentOfficial {
   href: string;
 }
 
@@ -95,7 +99,7 @@ export interface GovernmentOfficialsData {
     label: string;
     url: string;
   };
-  executive: GovernmentOfficial[];
+  executive: GovernmentExecutive[];
   legislative: {
     title: string;
     description: string;
