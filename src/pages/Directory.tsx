@@ -65,7 +65,17 @@ export default function Directory() {
               <h2 className="font-display text-xl font-semibold">
                 {office.name}
               </h2>
+              {office.shortName && (
+                <p className="mt-1 text-sm font-semibold text-ed-navy">
+                  {office.shortName}
+                </p>
+              )}
               <p className="mt-1">{office.barangay}, Lazi, Siquijor</p>
+              {office.description && (
+                <p className="mt-3 text-sm text-ed-ink-2">
+                  {office.description}
+                </p>
+              )}
               {'note' in office && (
                 <p className="mt-3 text-sm text-ed-ink-2">{office.note}</p>
               )}
@@ -78,9 +88,11 @@ export default function Directory() {
                     {phone}
                   </a>
                 ))}
-                <a className="break-all" href={'mailto:' + office.email}>
-                  {office.email}
-                </a>
+                {office.email && (
+                  <a className="break-all" href={'mailto:' + office.email}>
+                    {office.email}
+                  </a>
+                )}
               </div>
               <ul className="space-y-1">
                 {office.guides.map(guide => (
@@ -91,14 +103,16 @@ export default function Directory() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 text-sm text-ed-ink-2">
-                <a className="underline" href={office.url}>
-                  {office.source}
-                </a>
-                {office.sourceDate && ' · ' + office.sourceDate}
-                <br />
-                {office.checked}
-              </p>
+              {(office.source || office.checked) && (
+                <p className="mt-5 text-sm text-ed-ink-2">
+                  <a className="underline" href={office.url ?? '#'}>
+                    {office.source ?? 'Municipal office list'}
+                  </a>
+                  {office.sourceDate && ' · ' + office.sourceDate}
+                  <br />
+                  {office.checked}
+                </p>
+              )}
               <CorrectionLink title={office.name} anchor={office.id} />
             </article>
           ))}

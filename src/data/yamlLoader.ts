@@ -32,6 +32,7 @@ export interface CategoryIndexData {
 import servicesYamlContent from './services.yaml?raw';
 import civilDocumentsIndex from '../../content/services/civil-documents/index.yaml?raw';
 import governmentActivitiesYamlContent from './government.yaml?raw';
+import governmentOfficialsYamlContent from './governmentOfficials.yaml?raw';
 
 // Import all category index files statically
 import healthServicesIndex from '../../content/services/health-services/index.yaml?raw';
@@ -46,8 +47,6 @@ import disasterPreparednessIndex from '../../content/services/disaster-preparedn
 import housingLandUseIndex from '../../content/services/housing-land-use/index.yaml?raw';
 import governmentDepartmentsIndex from '../../content/government/departments/index.yaml?raw';
 import governmentDepartmentsLegislativeIndex from '../../content/government/departments/legislative/index.yaml?raw';
-
-import reportsAndStatisticsIndex from '../../content/government/reports-and-statistics/index.yaml?raw';
 
 import newsIndex from '../../content/government/news/index.yaml?raw';
 
@@ -68,7 +67,6 @@ const categoryIndexMap: { [key: string]: string } = {
   environment: environmentIndex,
   'disaster-preparedness': disasterPreparednessIndex,
   'housing-land-use': housingLandUseIndex,
-  'reports-and-statistics': reportsAndStatisticsIndex,
   news: newsIndex,
   'guides-and-regulations': guidesAndRegulationsIndex,
   'transparency-documents': transparencyDocumentsIndex,
@@ -84,6 +82,30 @@ export const serviceCategories: CategoryData = yaml.load(
 export const governmentCategories: CategoryData = yaml.load(
   governmentActivitiesYamlContent
 ) as CategoryData;
+
+export interface GovernmentOfficial {
+  name: string;
+  role: string;
+  href: string;
+}
+
+export interface GovernmentOfficialsData {
+  term: string;
+  source: {
+    label: string;
+    url: string;
+  };
+  executive: GovernmentOfficial[];
+  legislative: {
+    title: string;
+    description: string;
+    members: GovernmentOfficial[];
+  };
+}
+
+export const governmentOfficials: GovernmentOfficialsData = yaml.load(
+  governmentOfficialsYamlContent
+) as GovernmentOfficialsData;
 
 export interface CategoryIndex {
   title?: string;
