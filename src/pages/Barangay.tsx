@@ -55,7 +55,7 @@ export default function Barangay() {
         <div className="mt-8 flex flex-wrap gap-4">
           <Link
             className="border border-ed-navy px-4 py-3 text-ed-navy no-underline"
-            to={`/map?psgc=${item.psgc}`}
+            to={`/barangays?psgc=${item.psgc}#barangay-map`}
           >
             View boundary on map
           </Link>

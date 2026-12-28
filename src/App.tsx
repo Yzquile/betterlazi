@@ -4,7 +4,6 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import Directory from './pages/Directory';
-import Map from './pages/Map';
 import About from './pages/About';
 import Schools from './pages/Schools';
 import Barangays from './pages/Barangays';
@@ -39,7 +38,6 @@ function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/directory" element={<Directory />} />
-                <Route path="/map" element={<Map />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/schools" element={<Schools />} />
                 <Route path="/barangays" element={<Barangays />} />

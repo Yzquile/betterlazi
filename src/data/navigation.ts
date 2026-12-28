@@ -17,7 +17,6 @@ interface Category {
 export const mainNavigation: NavigationItem[] = [
   { label: 'Directory', href: '/directory' },
   { label: 'Barangays', href: '/barangays' },
-  { label: 'Map', href: '/map' },
   { label: 'Statistics', href: '/statistics' },
   {
     label: 'Services',

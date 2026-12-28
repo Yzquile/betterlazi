@@ -116,7 +116,7 @@ export default function EssentialMap() {
       </ul>
       <p className="mt-4 text-sm text-ed-ink-2">
         Positions are approximate.{' '}
-        <Link className="text-ed-navy underline" to="/map">
+        <Link className="text-ed-navy underline" to="/barangays">
           View barangay details and map sources
         </Link>
         . Boundaries © NAMRIA and PSA through OCHA, CC BY 3.0 IGO.
