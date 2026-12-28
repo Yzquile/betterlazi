@@ -33,11 +33,7 @@ export default function About() {
             <a href="https://github.com/Yzquile" className={linkClass}>
               @Yzquile
             </a>
-            . The project is open source, and its code is available in the{' '}
-            <a href={site.repository} className={linkClass}>
-              BetterLazi repository
-            </a>
-            .
+            . The project is open source and community-maintained.
           </p>
 
           <h2 className="mt-10 font-display text-2xl font-semibold">
@@ -92,11 +88,8 @@ export default function About() {
             Contributions can improve public information, translations,
             accessibility, and the application. When suggesting a content
             change, include the affected page and a dated public source. Visit
-            the{' '}
-            <a href={site.repository} className={linkClass}>
-              repository
-            </a>{' '}
-            to review the code and contribution information.
+            the Github Repository above to review the code and contribution
+            information.
           </p>
 
           <h2 className="mt-10 font-display text-2xl font-semibold">
