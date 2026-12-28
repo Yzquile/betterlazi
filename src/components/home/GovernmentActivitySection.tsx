@@ -158,21 +158,39 @@ export default function GovernmentActivitySection({
           </div>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {governmentOfficials.legislative.members.map((member, index) => (
-              <Link
-                key={member.name}
-                to={member.href}
-                className="group rounded-lg border border-ed-rule border-l-4 border-l-ed-green bg-ed-paper p-5 no-underline transition-colors hover:border-ed-navy hover:bg-white"
-              >
-                <span className="text-xs font-bold uppercase tracking-[0.12em] text-ed-ink-3">
-                  Member {String(index + 1).padStart(2, '0')}
-                </span>
-                <h3 className="mt-3 font-display text-lg font-semibold text-ed-ink group-hover:text-ed-navy">
-                  {member.name}
-                </h3>
-                <p className="mt-2 text-sm text-ed-ink-2">{member.role}</p>
-              </Link>
-            ))}
+            {governmentOfficials.legislative.members.map((member, index) => {
+              const content = (
+                <>
+                  <span className="text-xs font-bold uppercase tracking-[0.12em] text-ed-ink-3">
+                    Member {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="mt-3 font-display text-lg font-semibold text-ed-ink group-hover:text-ed-navy">
+                    {member.name}
+                  </h3>
+                  <p className="mt-2 text-sm text-ed-ink-2">{member.role}</p>
+                  {/* {!member.href && (
+                    <p className="mt-4 text-xs text-ed-ink-3">
+                      Details pending verification
+                    </p>
+                  )} */}
+                </>
+              );
+              const className =
+                'group rounded-lg border border-ed-rule border-l-4 border-l-ed-green bg-ed-paper p-5 no-underline transition-colors ' +
+                (member.href
+                  ? 'hover:border-ed-navy hover:bg-white'
+                  : 'cursor-default');
+
+              return member.href ? (
+                <Link key={member.name} to={member.href} className={className}>
+                  {content}
+                </Link>
+              ) : (
+                <article key={member.name} className={className}>
+                  {content}
+                </article>
+              );
+            })}
           </div>
 
           <p className="mt-8 text-center text-sm text-ed-ink-2">
