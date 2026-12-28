@@ -208,29 +208,9 @@ Brief description of the service.
 
 ## 🌐 Multilingual Support
 
-### Adding New Languages
+This starter-kit section is historical. For BetterLazi, follow the repository-specific [translation workflow](docs/TRANSLATIONS.md). The current app loads runtime locale files from `public/locales/<language>/`, uses same-slug Markdown sidecars such as `page.fil.md`, and validates priority translations with `i18n:check`.
 
-1. **Add language to configuration**
-   Edit `src/i18n/languages.ts`:
-
-   ```typescript
-   export const LANGUAGES: Record<LanguageType, LanguageInfo> = {
-     en: { code: 'en', name: 'English', nativeName: 'English' },
-     your_lang: {
-       code: 'your_lang',
-       name: 'Your Language',
-       nativeName: 'Native Name',
-     },
-   };
-   ```
-
-2. **Create translation files**
-   - Copy `src/i18n/locales/en.json` to `src/i18n/locales/your_lang.json`
-   - Translate all text content
-
-3. **Update content files**
-   - Create translated versions of your content files
-   - Use the same folder structure with language prefixes
+When adapting this starter kit to another project, keep the same principles: register the language, create complete interface locale files, preserve the English content structure, add localized content files beside their source pages, and run the project’s translation checks before deployment.
 
 ## 🚀 Deployment
 

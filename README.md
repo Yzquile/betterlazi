@@ -97,7 +97,7 @@ Add the category to the appropriate `src/data/services.yaml` or `src/data/govern
 
 ### Translations
 
-English Markdown is the fallback. A localized page may sit beside it using the same slug, for example `tax-registration.fil.md`. Interface strings belong in `src/i18n/locales/`; public locale assets belong in `public/locales/`. Run the relevant `pnpm i18n:check` or `pnpm content:i18n:check` command when changing translations.
+English Markdown is the fallback. A localized page may sit beside it using the same slug, for example `tax-registration.fil.md`. Runtime interface and content locale files belong in `public/locales/`. See the complete [translation workflow](docs/TRANSLATIONS.md).
 
 For longer writing and non-technical editing instructions, see [CONTENT-GUIDE.md](CONTENT-GUIDE.md) and [CONTENT-MANAGEMENT.md](CONTENT-MANAGEMENT.md). See [docs/service-guide-template.md](docs/service-guide-template.md) for a page template.
 
