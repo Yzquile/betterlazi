@@ -67,16 +67,13 @@ export default function About() {
               </Link>
             </li>
             <li>
-              <Link to="/map" className={linkClass}>
+              <Link to="/barangays" className={linkClass}>
                 Explore the barangay map
               </Link>
             </li>
             <li>
-              <Link
-                to="/government/reports-and-statistics/population-and-barangays"
-                className={linkClass}
-              >
-                View population figures and their sources
+              <Link to="/statistics" className={linkClass}>
+                View Lazi statistics
               </Link>
             </li>
           </ul>

@@ -7,7 +7,6 @@ import PageList from '../components/sections/PageList';
 import { useParams } from 'react-router';
 import { useEffect, useMemo, useState } from 'react';
 import ReactMarkdown, { defaultUrlTransform } from 'react-markdown';
-import PopulationChart from '../components/PopulationChart';
 import CorrectionLink from '../components/CorrectionLink';
 import remarkGfm from 'remark-gfm';
 import {
@@ -201,11 +200,6 @@ export default function Document({
   const title = markdownContent.title ?? humanize(documentSlug ?? '');
   const showSidebar =
     headings.length >= (categoryType === 'service' ? 1 : MIN_SIDEBAR_HEADINGS);
-  const isPopulationReport =
-    categoryType === 'government' &&
-    category === 'reports-and-statistics' &&
-    documentSlug === 'population-and-barangays';
-
   return (
     <>
       <SEO
@@ -259,16 +253,6 @@ export default function Document({
               }
               components={{
                 ...markdownComponents,
-                ...(isPopulationReport && {
-                  table: ({ node, children }) => (
-                    <>
-                      <PopulationChart node={node} />
-                      <markdownComponents.table>
-                        {children}
-                      </markdownComponents.table>
-                    </>
-                  ),
-                }),
               }}
             >
               {markdownContent.body}

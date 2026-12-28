@@ -1,4 +1,5 @@
 import { BarChart3, ExternalLink, MapPin, Users } from 'lucide-react';
+import type { ReactNode } from 'react';
 import SEO from '../components/SEO';
 import Container from '../components/ui/Container';
 import Section from '../components/ui/Section';
@@ -27,25 +28,25 @@ const history: [string, number][] = [
   ['2024', 23092],
 ];
 
-const barangays: [string, number][] = [
-  ['Campalanas', 2215],
-  ['Cangclaran', 598],
-  ['Cangomantong', 1130],
-  ['Capalasanan', 1286],
-  ['Catamboan (Pob.)', 1809],
-  ['Gabayan', 2097],
-  ['Kimba', 828],
-  ['Kinamandagan', 1039],
-  ['Lower Cabangcalan', 1053],
-  ['Nagerong', 1562],
-  ['Po-o', 746],
-  ['Simacolong', 2120],
-  ['Tagmanocan', 930],
-  ['Talayong', 661],
-  ['Tigbawan (Pob.)', 1642],
-  ['Tignao', 957],
-  ['Upper Cabangcalan', 770],
-  ['Ytaya', 1045],
+const barangays: [string, string, number][] = [
+  ['Campalanas', '1806103001', 2277],
+  ['Cangclaran', '1806103002', 616],
+  ['Cangomantong', '1806103003', 1133],
+  ['Capalasanan', '1806103004', 1317],
+  ['Catamboan', '1806103005', 1823],
+  ['Gabayan', '1806103006', 2159],
+  ['Kimba', '1806103007', 878],
+  ['Kinamandagan', '1806103008', 1043],
+  ['Lower Cabangcalan', '1806103009', 1069],
+  ['Nagerong', '1806103010', 1663],
+  ['Po-o', '1806103011', 762],
+  ['Simacolong', '1806103012', 2269],
+  ['Tagmanocan', '1806103013', 973],
+  ['Talayong', '1806103014', 674],
+  ['Tigbawan', '1806103015', 1646],
+  ['Tignao', '1806103016', 960],
+  ['Upper Cabangcalan', '1806103017', 774],
+  ['Ytaya', '1806103018', 1056],
 ];
 
 const poverty: [string, number][] = [
@@ -96,7 +97,7 @@ function DataSection({
 }: {
   title: string;
   description: string;
-  source: string;
+  source: ReactNode;
   children: React.ReactNode;
 }) {
   return (
@@ -114,7 +115,7 @@ function DataSection({
 }
 
 export default function Statistics() {
-  const ranked = [...barangays].sort((a, b) => b[1] - a[1]);
+  const ranked = [...barangays].sort((a, b) => b[2] - a[2]);
   const populationChange = (
     (history[history.length - 1][1] / history[history.length - 2][1] - 1) *
     100
@@ -134,6 +135,9 @@ export default function Statistics() {
             <p className="max-w-2xl text-lg leading-relaxed text-white/85">
               A quick view of the municipality’s population, communities, land
               area and local indicators, gathered from published public sources.
+            </p>
+            <p className="mt-4 text-sm text-white/70">
+              Municipal PSGC: 1806103000 · 18 barangays
             </p>
           </div>
         </Container>
@@ -161,8 +165,28 @@ export default function Statistics() {
         <div className="grid gap-12 lg:grid-cols-[1.15fr_.85fr]">
           <DataSection
             title="Population growth"
-            description="Lazi’s population has grown steadily across the recorded census years."
-            source="Philippine Statistics Authority (PSA) censuses"
+            description="Lazi’s population grew from 20,024 residents in 2010 to 23,092 on 1 July 2024."
+            source={
+              <>
+                <a
+                  href="https://rsso07.psa.gov.ph/system/files/publication/February%202024%20QuickStat%20-%20Siquijor.pdf#page=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline"
+                >
+                  PSA Siquijor historical counts
+                </a>{' '}
+                and the{' '}
+                <a
+                  href="https://rssonir.psa.gov.ph/content/highlights-population-municipality-lazi-siquijor-province-2024-census-population-popcen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline"
+                >
+                  PSA 2024 census release
+                </a>
+              </>
+            }
           >
             <div className="mb-7 flex items-end gap-3">
               <span className="font-display text-4xl font-bold text-ed-navy">
@@ -187,21 +211,33 @@ export default function Statistics() {
       <Section>
         <DataSection
           title="Population by barangay"
-          description="The 2020 Census population count for each of Lazi’s 18 barangays, ranked from largest to smallest."
-          source="PSA 2020 Census"
+          description="The 2024 Census population count for Lazi’s 18 barangays, ranked from largest to smallest. The PSA municipal directory lists these barangays as of 31 July 2025."
+          source={
+            <a
+              href="https://psa.gov.ph/classification/psgc/barangays/1806103000"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              PSA geographic directory for Lazi
+            </a>
+          }
         >
           <div className="grid gap-x-10 gap-y-4 lg:grid-cols-2">
-            {ranked.map(([name, value], index) => {
-              const max = ranked[0][1];
+            {ranked.map(([name, psgc, value], index) => {
+              const max = ranked[0][2];
               return (
                 <div
                   key={name}
-                  className="grid grid-cols-[2rem_9rem_1fr_4rem] items-center gap-3 text-sm"
+                  className="grid grid-cols-[2rem_minmax(9rem,12rem)_1fr_4rem] items-center gap-3 text-sm"
                 >
                   <span className="text-right font-semibold text-ed-ink-2">
                     {index + 1}
                   </span>
-                  <span className="truncate">{name}</span>
+                  <span className="min-w-0 truncate">
+                    <span className="block truncate">{name}</span>
+                    <span className="block text-xs text-ed-ink-2">{psgc}</span>
+                  </span>
                   <div className="h-2 bg-ed-paper-3" aria-hidden="true">
                     <div
                       className="h-full bg-ed-navy"
