@@ -190,22 +190,34 @@ const Navbar: React.FC = () => {
         <Container className="flex items-center">
           {mainNavigation.map(item => (
             <div key={item.label} className="group relative">
-              <Link to={item.href} className={navLinkClass}>
+              <Link
+                to={item.href}
+                className={`${navLinkClass} ${item.children ? 'group-hover:bg-ed-navy-tint group-focus-within:bg-ed-navy-tint' : ''}`}
+              >
                 {navLabel(item.label)}
                 {item.children && (
                   <ChevronDown className="h-4 w-4" aria-hidden />
                 )}
               </Link>
               {item.children && (
-                <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                  <div>
+                <div className="invisible absolute left-0 top-full z-50 w-[min(26rem,calc(100vw-2rem))] border border-ed-rule bg-ed-paper p-3 opacity-0 shadow-[0_10px_24px_rgba(3,24,64,0.14)] transition-[opacity,visibility] duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                  <div className="space-y-1">
                     {item.children.map(child => (
                       <Link
                         key={child.label}
                         to={child.href}
-                        className="block px-4 py-2.5 text-sm text-ed-ink-2 no-underline hover:bg-ed-navy-tint hover:text-ed-navy"
+                        target={child.target}
+                        rel={child.rel}
+                        className="group/item block px-4 py-3.5 text-ed-ink-2 no-underline transition-colors hover:bg-ed-navy-tint hover:text-ed-navy focus:bg-ed-navy-tint focus:text-ed-navy"
                       >
-                        {child.label}
+                        <span className="block font-display text-base font-semibold text-ed-navy">
+                          {child.label}
+                        </span>
+                        {child.description && (
+                          <span className="mt-1 block text-sm leading-snug text-ed-ink-2 group-hover/item:text-ed-navy">
+                            {child.description}
+                          </span>
+                        )}
                       </Link>
                     ))}
                   </div>

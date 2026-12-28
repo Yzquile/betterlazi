@@ -15,5 +15,8 @@ export type LanguageType =
 export interface NavigationItem {
   label: string;
   href: string;
+  description?: string;
+  target?: '_self' | '_blank' | '_parent' | '_top';
+  rel?: string;
   children?: NavigationItem[];
 }

@@ -11,6 +11,7 @@ export interface Category {
   category: string;
   slug: string;
   description: string;
+  navigationDescription?: string;
   icon: string;
   subcategories?: Subcategory[]; // Keep for backward compatibility
 }

@@ -7,63 +7,74 @@ categories:
   - category: 'Civil Documents'
     slug: 'civil-documents'
     description: 'Guidance on obtaining civil registry certificates, personal documents, and government-issued identification, including birth, marriage, and death certificates and passport applications.'
+    navigationDescription: 'Birth, marriage, death, passport, and other civil records.'
     icon: 'FileText'
   # Health Services
   - category: 'Health Services'
     slug: 'health-services'
     description: 'Clinic and hospital contacts, family planning and TB laboratory locations.'
+    navigationDescription: 'Clinics, hospitals, and public health programs.'
     icon: 'Heart'
 
   # Education Services
   - category: 'Education'
     slug: 'education'
     description: 'Training contacts, scholarship inquiries and dated education records.'
+    navigationDescription: 'Schools, scholarships, and learning opportunities.'
     icon: 'GraduationCap'
 
   # Business & Livelihood Services
   - category: 'Business and Livelihood'
     slug: 'business'
     description: 'Permit guidance, market information and agricultural trade fairs.'
+    navigationDescription: 'Permits, markets, and livelihood opportunities.'
     icon: 'Building2'
 
   # Social Welfare Services
   - category: 'Social Welfare'
     slug: 'social-welfare'
     description: 'DSWD assistance and program inquiries.'
+    navigationDescription: 'Assistance programs and support for residents.'
     icon: 'Users'
-  
+
   # Agriculture & Fisheries Services
   - category: 'Agriculture & Fisheries'
     slug: 'agriculture-fisheries'
     description: 'Irrigation systems and farmer organizations in Lazi.'
+    navigationDescription: 'Farming, fisheries, irrigation, and producer groups.'
     icon: 'Wheat'
-  
+
   # Infrastructure & Public Works Services
   - category: 'Infrastructure & Public Works'
     slug: 'infrastructure-public-works'
     description: 'Public records for road works in Lazi.'
+    navigationDescription: 'Roads, public works, and local infrastructure.'
     icon: 'Wrench'
-  
+
   # Garbage and Waste Disposal Services
   - category: 'Garbage and Waste Disposal'
     slug: 'garbage-waste-disposal'
     description: 'Waste sorting and collection responsibilities under Philippine law.'
+    navigationDescription: 'Waste collection, sorting, and proper disposal.'
     icon: 'Trash2'
-  
+
   # Environment Services
   - category: 'Environment'
     slug: 'environment'
     description: 'Provincial environmental policies affecting Lazi.'
+    navigationDescription: 'Environmental policies and local natural resources.'
     icon: 'TreePine'
-  
+
   # Disaster Preparedness Services
   - category: 'Disaster Preparedness'
     slug: 'disaster-preparedness'
     description: 'National emergency calls and hazard information for local planning.'
+    navigationDescription: 'Emergency contacts, hazards, and preparedness information.'
     icon: 'Shield'
-  
+
   # Housing & Land Use Services
   - category: 'Housing & Land Use'
     slug: 'housing-land-use'
     description: 'Land-use planning records and zoning inquiries.'
+    navigationDescription: 'Land use, zoning, housing, and development records.'
     icon: 'Home'

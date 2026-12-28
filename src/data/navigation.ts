@@ -9,6 +9,8 @@ interface Subcategory {
 interface Category {
   category: string;
   slug: string;
+  description: string;
+  navigationDescription?: string;
   subcategories: Subcategory[];
 }
 
@@ -23,6 +25,7 @@ export const mainNavigation: NavigationItem[] = [
     children: (servicesData.categories as Category[]).map(category => ({
       label: category.category,
       href: `/services/${category.slug}`,
+      description: category.navigationDescription ?? category.description,
     })),
   },
   {
@@ -31,11 +34,24 @@ export const mainNavigation: NavigationItem[] = [
   },
 ];
 
-export const footerNavigation = {
+export const footerNavigation: {
+  mainSections: Array<{
+    title: string;
+    links: NavigationItem[];
+  }>;
+} = {
   mainSections: [
     {
       title: 'About',
-      links: [{ label: 'About BetterLazi', href: '/about' }],
+      links: [
+        { label: 'About BetterLazi', href: '/about' },
+        {
+          label: 'Github Repository',
+          href: 'https://github.com/yzquile/betterlazi',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        },
+      ],
     },
     {
       title: 'Services',
@@ -46,21 +62,36 @@ export const footerNavigation = {
           .map(category => ({
             label: category.category,
             href: `/services/${category.slug}`,
+            description: category.navigationDescription ?? category.description,
           })),
       ],
     },
     {
       title: 'Government',
       links: [
-        { label: 'Open Data', href: 'https://data.gov.ph' },
-        { label: 'Freedom of Information', href: 'https://www.foi.gov.ph' },
+        {
+          label: 'Open Data',
+          href: 'https://data.gov.ph',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        },
+        {
+          label: 'Freedom of Information',
+          href: 'https://www.foi.gov.ph',
+          target: '_blank',
+          rel: 'noopener noreferrer',
+        },
         {
           label: 'Contact Center',
           href: 'https://contactcenterngbayan.gov.ph',
+          target: '_blank',
+          rel: 'noopener noreferrer',
         },
         {
           label: 'Official Gazette',
           href: 'https://www.officialgazette.gov.ph',
+          target: '_blank',
+          rel: 'noopener noreferrer',
         },
       ],
     },
