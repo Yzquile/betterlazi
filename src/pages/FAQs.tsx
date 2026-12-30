@@ -33,6 +33,11 @@ const faqs = [
     answer:
       'No. BetterLazi is an independent and unofficial civic technology initiative. For official transactions, contact the responsible municipal office using the published office information.',
   },
+  {
+    question: 'Who developed BetterLazi?',
+    answer:
+      'BetterLazi was created and is maintained by Jonathan Alvarado as an independent, open-source civic technology project for Lazi, Siquijor. It is not affiliated with, funded by, or endorsed by the municipal government.',
+  },
 ];
 
 export default function FAQs() {
