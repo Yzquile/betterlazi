@@ -66,32 +66,11 @@ export const footerNavigation: {
       ],
     },
     {
-      title: 'Government',
+      title: 'Resources',
       links: [
-        {
-          label: 'Open Data',
-          href: 'https://data.gov.ph',
-          target: '_blank',
-          rel: 'noopener noreferrer',
-        },
-        {
-          label: 'Freedom of Information',
-          href: 'https://www.foi.gov.ph',
-          target: '_blank',
-          rel: 'noopener noreferrer',
-        },
-        {
-          label: 'Contact Center',
-          href: 'https://contactcenterngbayan.gov.ph',
-          target: '_blank',
-          rel: 'noopener noreferrer',
-        },
-        {
-          label: 'Official Gazette',
-          href: 'https://www.officialgazette.gov.ph',
-          target: '_blank',
-          rel: 'noopener noreferrer',
-        },
+        { label: 'Sitemap', href: '/sitemap' },
+        { label: 'Accessibility', href: '/accessibility' },
+        { label: 'FAQs', href: '/faqs' },
       ],
     },
   ],

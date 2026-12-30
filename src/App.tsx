@@ -14,6 +14,9 @@ import Document from './pages/Document';
 import Government from './pages/Government';
 import Statistics from './pages/Statistics';
 import Search from './pages/Search';
+import Sitemap from './pages/Sitemap';
+import Accessibility from './pages/Accessibility';
+import FAQs from './pages/FAQs';
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 
 function App() {
@@ -56,6 +59,9 @@ function App() {
                   element={<Document categoryType="government" />}
                 />
                 <Route path="/search" element={<Search />} />
+                <Route path="/sitemap" element={<Sitemap />} />
+                <Route path="/accessibility" element={<Accessibility />} />
+                <Route path="/faqs" element={<FAQs />} />
                 <Route path="/:lang/:documentSlug" element={<Document />} />
                 <Route path="/:documentSlug" element={<Document />} />
               </Routes>
