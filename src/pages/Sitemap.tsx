@@ -1,5 +1,5 @@
+import { Link } from 'react-router';
 import {
-  ArrowUpRight,
   Building2,
   CircleHelp,
   Grid2X2,
@@ -7,142 +7,180 @@ import {
   Landmark,
   type LucideIcon,
 } from 'lucide-react';
-import { Link } from 'react-router';
 import SEO from '../components/SEO';
 import Container from '../components/ui/Container';
 import { municipalOffices } from '../data/directory';
 import { governmentCategories, serviceCategories } from '../data/yamlLoader';
 
-const primaryLinks = [
-  { label: 'Home', href: '/' },
-  { label: 'Directory', href: '/directory' },
-  { label: 'Barangays', href: '/barangays' },
-  { label: 'Statistics', href: '/statistics' },
-  { label: 'Services', href: '/services' },
-  { label: 'Government', href: '/government' },
-  { label: 'About BetterLazi', href: '/about' },
-  { label: 'Search', href: '/search' },
-  { label: 'FAQs', href: '/faqs' },
-  { label: 'Accessibility', href: '/accessibility' },
+type SitemapLink = { label: string; href: string };
+
+type SitemapSectionData = {
+  id: string;
+  title: string;
+  icon: LucideIcon;
+  /** Landing page for the section. The heading links to it. */
+  href?: string;
+  links: SitemapLink[];
+};
+
+// Each destination appears once: section landing pages are the headings,
+// so they are not repeated in the lists below them.
+const sections: SitemapSectionData[] = [
+  {
+    id: 'general',
+    title: 'Main navigation',
+    icon: Home,
+    links: [
+      { label: 'Home', href: '/' },
+      { label: 'Statistics', href: '/statistics' },
+      { label: 'Barangays', href: '/barangays' },
+      { label: 'Search', href: '/search' },
+    ],
+  },
+  {
+    id: 'services',
+    title: 'Services',
+    icon: Grid2X2,
+    href: '/services',
+    links: serviceCategories.categories.map(category => ({
+      label: category.category,
+      href: `/services/${category.slug}`,
+    })),
+  },
+  {
+    id: 'government',
+    title: 'Government',
+    icon: Landmark,
+    href: '/government',
+    links: [
+      ...governmentCategories.categories.map(category => ({
+        label: category.category,
+        href: `/government/${category.slug}`,
+      })),
+      {
+        label: 'Sangguniang Bayan',
+        href: '/government/departments/legislative',
+      },
+    ],
+  },
+  {
+    id: 'offices',
+    title: 'Municipal offices',
+    icon: Building2,
+    href: '/directory',
+    links: municipalOffices
+      .map(office => ({
+        label: office.name,
+        href: `/directory#${office.id}`,
+      }))
+      .sort((a, b) => a.label.localeCompare(b.label)),
+  },
+  {
+    id: 'help',
+    title: 'Help and about',
+    icon: CircleHelp,
+    links: [
+      { label: 'About BetterLazi', href: '/about' },
+      { label: 'FAQs', href: '/faqs' },
+      { label: 'Accessibility', href: '/accessibility' },
+    ],
+  },
 ];
 
-const governmentLinks = [
-  { label: 'Government home', href: '/government' },
-  ...governmentCategories.categories.map(category => ({
-    label: category.category,
-    href: `/government/${category.slug}`,
-  })),
-  { label: 'Sangguniang Bayan', href: '/government/departments/legislative' },
-];
+const focusRing =
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2';
 
 export default function Sitemap() {
   return (
-    <main className="flex-grow">
+    <main className="flex-grow bg-ed-paper">
       <SEO title="Sitemap" />
 
-      <section className="bg-ed-navy-2 py-10 text-white md:py-14">
+      <header className="bg-ed-navy-2 py-8 text-white md:py-10">
         <Container>
-          <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm font-semibold">
-              <Landmark className="h-4 w-4" aria-hidden="true" />
-              Navigation
-            </span>
-            <h1 className="mt-4 font-display text-4xl font-bold tracking-[-0.03em] md:text-5xl">
+          <div className="mx-auto max-w-5xl">
+            <h1 className="m-0 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
               Sitemap
             </h1>
-            <p className="mt-3 text-white/80 md:text-lg">
-              Navigate all pages and services of BetterLazi
+            <p className="mt-2 max-w-xl text-base leading-relaxed text-white/80">
+              Every page on BetterLazi, grouped by what you are looking for.
             </p>
-          </div>
-        </Container>
-      </section>
 
-      <section className="bg-ed-paper py-12 md:py-16">
-        <Container>
-          <div className="space-y-14">
-            <SitemapSection
-              icon={Home}
-              title="Main Navigation"
-              links={primaryLinks}
-              columns="sm:grid-cols-2 lg:grid-cols-5"
-            />
-            <SitemapSection
-              icon={Grid2X2}
-              title="Service Categories"
-              links={[
-                { label: 'All Services', href: '/services' },
-                ...serviceCategories.categories.map(category => ({
-                  label: category.category,
-                  href: `/services/${category.slug}`,
-                })),
-              ]}
-              columns="sm:grid-cols-2 lg:grid-cols-5"
-            />
-            <SitemapSection
-              icon={Building2}
-              title="Municipal Offices"
-              links={municipalOffices.map(office => ({
-                label: office.name,
-                href: `/directory#${office.id}`,
-              }))}
-              columns="sm:grid-cols-2 lg:grid-cols-4"
-            />
-            <SitemapSection
-              icon={Landmark}
-              title="Government & Legislative"
-              links={governmentLinks}
-              columns="sm:grid-cols-2 lg:grid-cols-5"
-            />
-            <SitemapSection
-              icon={CircleHelp}
-              title="Resources"
-              links={[
-                { label: 'FAQs', href: '/faqs' },
-                { label: 'Accessibility', href: '/accessibility' },
-                { label: 'About BetterLazi', href: '/about' },
-              ]}
-              columns="sm:grid-cols-2 lg:grid-cols-5"
-            />
+            <nav aria-label="Sitemap sections" className="mt-5">
+              <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
+                {sections.map(section => (
+                  <li key={section.id} className="m-0">
+                    <a
+                      href={`#${section.id}`}
+                      className={`flex min-h-11 items-center rounded-md border border-white/25 px-3.5 text-sm font-medium text-white no-underline hover:bg-white/10 focus-visible:ring-white focus-visible:ring-offset-ed-navy-2 ${focusRing}`}
+                    >
+                      {section.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </Container>
-      </section>
+      </header>
+
+      <div className="py-6 md:py-10">
+        <Container>
+          <div className="mx-auto max-w-5xl divide-y divide-ed-ink/10">
+            {sections.map(section => (
+              <SitemapSection key={section.id} {...section} />
+            ))}
+          </div>
+        </Container>
+      </div>
     </main>
   );
 }
 
 function SitemapSection({
-  icon: Icon,
+  id,
   title,
+  icon: Icon,
+  href,
   links,
-  columns,
-}: {
-  icon: LucideIcon;
-  title: string;
-  links: Array<{ label: string; href: string }>;
-  columns: string;
-}) {
+}: SitemapSectionData) {
+  const headingId = `${id}-heading`;
+
   return (
-    <section>
-      <div className="flex items-center gap-3 border-b border-ed-rule pb-4">
-        <div className="flex h-8 w-8 items-center justify-center rounded-md bg-ed-navy text-white">
+    <section
+      id={id}
+      aria-labelledby={headingId}
+      className="grid scroll-mt-24 gap-3 py-7 md:grid-cols-[14rem_1fr] md:gap-8"
+    >
+      <div className="flex items-center gap-3">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-ed-navy text-white">
           <Icon className="h-4 w-4" aria-hidden="true" />
         </div>
-        <h2 className="font-display text-xl font-semibold text-ed-ink">
-          {title}
+        <h2
+          id={headingId}
+          className="m-0 font-display text-xl font-bold leading-10 text-ed-ink"
+        >
+          {href ? (
+            <Link
+              to={href}
+              className={`rounded text-ed-navy underline decoration-ed-navy/30 underline-offset-4 hover:decoration-ed-navy focus-visible:ring-ed-navy ${focusRing}`}
+            >
+              {title}
+            </Link>
+          ) : (
+            title
+          )}
         </h2>
       </div>
-      <ul className={`mt-4 grid gap-2 ${columns}`}>
+
+      {/* CSS columns keep lists reading top to bottom, then across */}
+      <ul className="m-0 list-none columns-1 gap-8 p-0 sm:columns-2 lg:columns-3">
         {links.map(link => (
-          <li key={`${title}-${link.href}`}>
+          <li key={link.href} className="m-0 break-inside-avoid">
             <Link
-              className="group flex min-h-9 items-center gap-2 rounded-md border border-ed-rule bg-ed-paper px-3 py-2 text-sm text-ed-ink no-underline transition-colors hover:border-ed-navy hover:text-ed-navy"
               to={link.href}
+              className={`flex min-h-11 items-center rounded py-2 text-sm leading-snug text-ed-ink no-underline underline-offset-4 hover:text-ed-navy hover:underline focus-visible:ring-ed-navy ${focusRing}`}
             >
-              <ArrowUpRight
-                className="h-3.5 w-3.5 shrink-0 text-ed-ink-3 transition-transform group-hover:translate-x-0.5"
-                aria-hidden="true"
-              />
-              <span>{link.label}</span>
+              {link.label}
             </Link>
           </li>
         ))}
