@@ -84,7 +84,7 @@ export default function GovernmentActivitySection({
         </Container>
       </section>
 
-      <Section className="!py-16 md:!py-24">
+      <Section className="!py-8 md:!py-16">
         <Container>
           <div className="text-center">
             <span className={`${badgeClass} bg-ed-navy text-white`}>
@@ -142,10 +142,12 @@ export default function GovernmentActivitySection({
         </Container>
       </Section>
 
-      <section className="bg-ed-paper-2 py-16 md:py-24">
+      <section className="bg-ed-paper-2 py-8 md:py-16">
         <Container>
           <div className="text-center">
-            <span className={`${badgeClass} bg-ed-green text-white`}>
+            <span
+              className={`${badgeClass} border border-ed-rule bg-ed-paper-3 text-ed-navy`}
+            >
               <Users className="h-4 w-4" aria-hidden="true" />
               Legislative Branch
             </span>
@@ -200,10 +202,12 @@ export default function GovernmentActivitySection({
         </Container>
       </section>
 
-      <Section tone="tint" className="!py-16 md:!py-24">
+      <Section tone="tint" className="!py-8 md:!py-16">
         <Container>
           <div className="text-center">
-            <span className={`${badgeClass} bg-ed-paper-3 text-ed-navy`}>
+            <span
+              className={`${badgeClass} border border-ed-rule bg-ed-paper-3 text-ed-navy`}
+            >
               <Building2 className="h-4 w-4" aria-hidden="true" />
               Municipal Offices
             </span>

@@ -1,14 +1,14 @@
 import { Link } from 'react-router';
 import {
+  ArrowRight,
   Building2,
-  CircleHelp,
   Grid2X2,
   Home,
   Landmark,
+  Network,
   type LucideIcon,
 } from 'lucide-react';
 import SEO from '../components/SEO';
-import Container from '../components/ui/Container';
 import { municipalOffices } from '../data/directory';
 import { governmentCategories, serviceCategories } from '../data/yamlLoader';
 
@@ -18,40 +18,49 @@ type SitemapSectionData = {
   id: string;
   title: string;
   icon: LucideIcon;
-  /** Landing page for the section. The heading links to it. */
-  href?: string;
   links: SitemapLink[];
 };
 
-// Each destination appears once: section landing pages are the headings,
-// so they are not repeated in the lists below them.
 const sections: SitemapSectionData[] = [
   {
-    id: 'general',
-    title: 'Main navigation',
+    id: 'main',
+    title: 'Main Navigation',
     icon: Home,
     links: [
       { label: 'Home', href: '/' },
+      { label: 'Services', href: '/services' },
+      { label: 'Government', href: '/government' },
       { label: 'Statistics', href: '/statistics' },
+      { label: 'Directory', href: '/directory' },
       { label: 'Barangays', href: '/barangays' },
+      { label: 'About BetterLazi', href: '/about' },
       { label: 'Search', href: '/search' },
+      { label: 'FAQs', href: '/faqs' },
+      { label: 'Accessibility', href: '/accessibility' },
     ],
   },
   {
     id: 'services',
-    title: 'Services',
+    title: 'Service Categories',
     icon: Grid2X2,
-    href: '/services',
     links: serviceCategories.categories.map(category => ({
       label: category.category,
       href: `/services/${category.slug}`,
     })),
   },
   {
+    id: 'offices',
+    title: 'Municipal Offices',
+    icon: Building2,
+    links: municipalOffices.map(office => ({
+      label: office.name,
+      href: `/directory#${office.id}`,
+    })),
+  },
+  {
     id: 'government',
-    title: 'Government',
+    title: 'Government & Legislative',
     icon: Landmark,
-    href: '/government',
     links: [
       ...governmentCategories.categories.map(category => ({
         label: category.category,
@@ -63,123 +72,78 @@ const sections: SitemapSectionData[] = [
       },
     ],
   },
-  {
-    id: 'offices',
-    title: 'Municipal offices',
-    icon: Building2,
-    href: '/directory',
-    links: municipalOffices
-      .map(office => ({
-        label: office.name,
-        href: `/directory#${office.id}`,
-      }))
-      .sort((a, b) => a.label.localeCompare(b.label)),
-  },
-  {
-    id: 'help',
-    title: 'Help and about',
-    icon: CircleHelp,
-    links: [
-      { label: 'About BetterLazi', href: '/about' },
-      { label: 'FAQs', href: '/faqs' },
-      { label: 'Accessibility', href: '/accessibility' },
-    ],
-  },
 ];
 
-const focusRing =
-  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2';
+// Plain CSS, scoped under .smap, so the page does not depend on utility classes.
+const styles = `
+.smap { flex-grow: 1; background: #fff; color: #171a21; }
+.smap-hero { padding: 48px 20px; text-align: center; color: #fff;
+  background: var(--color-ed-navy-2); }
+.smap-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px;
+  border-radius: 999px; background: rgba(255,255,255,.15); font-size: 13px; font-weight: 500; }
+.smap .smap-hero h1 { margin: 16px 0 0; color: #fff; font-size: 32px; line-height: 1.2; }
+.smap .smap-hero p { margin: 12px 0 0; color: rgba(255,255,255,.9); font-size: 16px; }
+.smap-body { max-width: 1192px; margin: 0 auto; padding: 56px 20px 64px;
+  display: flex; flex-direction: column; gap: 48px; }
+.smap-head { display: flex; align-items: center; gap: 12px; margin-bottom: 24px;
+  padding-bottom: 16px; border-bottom: 1px solid #e5e7eb; }
+.smap-icon { display: flex; flex: none; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 8px; background: #003399; color: #fff; }
+.smap .smap-head h2 { margin: 0; color: #171a21; font-size: 18px; line-height: 1.3; }
+.smap .smap-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.smap .smap-list li { margin: 0; }
+.smap .smap-link { display: flex; align-items: center; gap: 10px; box-sizing: border-box;
+  height: 100%; min-height: 44px; padding: 10px 14px; border: 1px solid #e5e7eb;
+  border-radius: 8px; color: #171a21; font-size: 13px; line-height: 1.35;
+  text-decoration: none; transition: border-color .15s, background-color .15s; }
+.smap-link svg { flex: none; color: #6b7280; }
+.smap .smap-link:hover { border-color: #003399; background: #f2f5fc; color: #003399; }
+.smap-link:hover svg { color: #003399; }
+.smap .smap-link:focus-visible { outline: 2px solid #003399; outline-offset: 2px; }
+`;
 
 export default function Sitemap() {
   return (
-    <main className="flex-grow bg-ed-paper">
+    <main className="smap">
       <SEO title="Sitemap" />
+      <style>{styles}</style>
 
-      <header className="bg-ed-navy-2 py-8 text-white md:py-10">
-        <Container>
-          <div className="mx-auto max-w-5xl">
-            <h1 className="m-0 font-display text-3xl font-bold tracking-tight text-white md:text-4xl">
-              Sitemap
-            </h1>
-            <p className="mt-2 max-w-xl text-base leading-relaxed text-white/80">
-              Every page on BetterLazi, grouped by what you are looking for.
-            </p>
-
-            <nav aria-label="Sitemap sections" className="mt-5">
-              <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
-                {sections.map(section => (
-                  <li key={section.id} className="m-0">
-                    <a
-                      href={`#${section.id}`}
-                      className={`flex min-h-11 items-center rounded-md border border-white/25 px-3.5 text-sm font-medium text-white no-underline hover:bg-white/10 focus-visible:ring-white focus-visible:ring-offset-ed-navy-2 ${focusRing}`}
-                    >
-                      {section.title}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
-        </Container>
+      <header className="smap-hero">
+        <span className="smap-pill">
+          <Network size={14} aria-hidden="true" />
+          Navigation
+        </span>
+        <h1>Sitemap</h1>
+        <p>Navigate all pages and services of BetterLazi</p>
       </header>
 
-      <div className="py-6 md:py-10">
-        <Container>
-          <div className="mx-auto max-w-5xl divide-y divide-ed-ink/10">
-            {sections.map(section => (
-              <SitemapSection key={section.id} {...section} />
-            ))}
-          </div>
-        </Container>
+      <div className="smap-body">
+        {sections.map(section => (
+          <SitemapSection key={section.id} {...section} />
+        ))}
       </div>
     </main>
   );
 }
 
-function SitemapSection({
-  id,
-  title,
-  icon: Icon,
-  href,
-  links,
-}: SitemapSectionData) {
+function SitemapSection({ id, title, icon: Icon, links }: SitemapSectionData) {
   const headingId = `${id}-heading`;
 
   return (
-    <section
-      id={id}
-      aria-labelledby={headingId}
-      className="grid scroll-mt-24 gap-3 py-7 md:grid-cols-[14rem_1fr] md:gap-8"
-    >
-      <div className="flex items-center gap-3">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-ed-navy text-white">
-          <Icon className="h-4 w-4" aria-hidden="true" />
+    <section aria-labelledby={headingId}>
+      <div className="smap-head">
+        <div className="smap-icon">
+          <Icon size={17} aria-hidden="true" />
         </div>
-        <h2
-          id={headingId}
-          className="m-0 font-display text-xl font-bold leading-10 text-ed-ink"
-        >
-          {href ? (
-            <Link
-              to={href}
-              className={`rounded text-ed-navy underline decoration-ed-navy/30 underline-offset-4 hover:decoration-ed-navy focus-visible:ring-ed-navy ${focusRing}`}
-            >
-              {title}
-            </Link>
-          ) : (
-            title
-          )}
-        </h2>
+        <h2 id={headingId}>{title}</h2>
       </div>
 
-      {/* CSS columns keep lists reading top to bottom, then across */}
-      <ul className="m-0 list-none columns-1 gap-8 p-0 sm:columns-2 lg:columns-3">
+      <ul className="smap-list">
         {links.map(link => (
-          <li key={link.href} className="m-0 break-inside-avoid">
-            <Link
-              to={link.href}
-              className={`flex min-h-11 items-center rounded py-2 text-sm leading-snug text-ed-ink no-underline underline-offset-4 hover:text-ed-navy hover:underline focus-visible:ring-ed-navy ${focusRing}`}
-            >
+          <li key={link.href}>
+            <Link to={link.href} className="smap-link">
+              <ArrowRight size={14} strokeWidth={1.8} aria-hidden="true" />
               {link.label}
             </Link>
           </li>
